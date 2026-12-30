@@ -1,0 +1,5 @@
+"NSContactsUsageDescription" = "MomoMet uses contacts to find people you know and invite friends. Contacts are not shown to other users.";
+"NSCameraUsageDescription" = "MomoMet uses the camera for photos and videos in posts.";
+"NSPhotoLibraryUsageDescription" = "MomoMet uses your photo library to add photos and videos to posts.";
+"NSMicrophoneUsageDescription" = "MomoMet uses the microphone to add audio to an icebreaker.";
+"CFBundleDisplayName" = "MomoMet";

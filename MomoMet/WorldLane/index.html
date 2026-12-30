@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja" style="background-color: rgb(187, 215, 94);">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>あなたの世界</title>
+  <style>
+    html, body { background-color: rgb(187, 215, 94); }
+  </style>
+  <link rel="stylesheet" href="world.css" />
+</head>
+<body style="background-color: rgb(187, 215, 94);">
+  <div id="world-viewport">
+    <header id="world-nav">
+      <button type="button" id="world-recall" aria-label="戻る">
+        <img src="assets/world-map-recall.png" alt="" />
+      </button>
+      <h1 id="world-title">あなたの世界</h1>
+    </header>
+    <div id="world-scroll">
+      <div id="world-canvas">
+        <div id="world-map" role="img" aria-label="friend map"></div>
+        <svg id="world-lines" aria-hidden="true"></svg>
+        <div id="world-nodes"></div>
+      </div>
+    </div>
+  </div>
+  <script src="world.js"></script>
+</body>
+</html>

@@ -1,0 +1,1006 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3EDE654C30624D2900D1755A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3EDE654030624D2900D1755A /* Assets.xcassets */; };
+		3EDE654E30624D2900D1755A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3EDE654330624D2900D1755A /* LaunchScreen.storyboard */; };
+		3EDE654F30624D2900D1755A /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3EDE654630624D2900D1755A /* Main.storyboard */; };
+		3EDE655030624D2900D1755A /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EDE653F30624D2900D1755A /* AppDelegate.m */; };
+		3EDE655130624D2900D1755A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EDE654430624D2900D1755A /* main.m */; };
+		3EDE655230624D2900D1755A /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 3EDE654830624D2900D1755A /* SceneDelegate.m */; };
+		3EFF63583064C82100E79573 /* moeload.gif in Resources */ = {isa = PBXBuildFile; fileRef = 3EFF63573064C82100E79573 /* moeload.gif */; };
+		A100000130624D2900D1755A /* TwilightPreludeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100001130624D2900D1755A /* TwilightPreludeViewController.m */; };
+		A100000730624D2900D1755A /* ForgeEnrollmentViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100001730624D2900D1755A /* ForgeEnrollmentViewController.m */; };
+		A100000830624D2900D1755A /* OriginSeasonViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100001930624D2900D1755A /* OriginSeasonViewController.m */; };
+		A100000930624D2900D1755A /* RealmHavenViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100001B30624D2900D1755A /* RealmHavenViewController.m */; };
+		A100000A30624D2900D1755A /* KinshipPolarityViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100001D30624D2900D1755A /* KinshipPolarityViewController.m */; };
+		A100000B30624D2900D1755A /* OrdinaryRhythmViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100001F30624D2900D1755A /* OrdinaryRhythmViewController.m */; };
+		A100000C30624D2900D1755A /* AffinityScopeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100002130624D2900D1755A /* AffinityScopeViewController.m */; };
+		A100000D30624D2900D1755A /* CreedIdentityViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100002330624D2900D1755A /* CreedIdentityViewController.m */; };
+		A100000E30624D2900D1755A /* VintageSpanViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100002530624D2900D1755A /* VintageSpanViewController.m */; };
+		A100000F30624D2900D1755A /* IntroEchoViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100002730624D2900D1755A /* IntroEchoViewController.m */; };
+		A100002C30624D2900D1755A /* PortraitForgeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100002930624D2900D1755A /* PortraitForgeViewController.m */; };
+		A100002D30624D2900D1755A /* ForgePhotoWell.m in Sources */ = {isa = PBXBuildFile; fileRef = A100002B30624D2900D1755A /* ForgePhotoWell.m */; };
+		A100003030624D2900D1755A /* SparkOfferingSheetViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100003230624D2900D1755A /* SparkOfferingSheetViewController.m */; };
+		A100003530624D2900D1755A /* KinshipViaViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100003430624D2900D1755A /* KinshipViaViewController.m */; };
+		A100003830624D2900D1755A /* SparkPromptForgeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100003730624D2900D1755A /* SparkPromptForgeViewController.m */; };
+		A100003B30624D2900D1755A /* SparkPromptPickerSheetViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100003A30624D2900D1755A /* SparkPromptPickerSheetViewController.m */; };
+		A100003E30624D2900D1755A /* MoeLoadGifVeil.m in Sources */ = {isa = PBXBuildFile; fileRef = A100003D30624D2900D1755A /* MoeLoadGifVeil.m */; };
+		A100004030624D2900D1755A /* KinshipInviteViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100004230624D2900D1755A /* KinshipInviteViewController.m */; };
+		A100004830624D2900D1755A /* TwilightKeelBar.m in Sources */ = {isa = PBXBuildFile; fileRef = A100004630624D2900D1755A /* TwilightKeelBar.m */; };
+		A100004930624D2900D1755A /* TwilightPivotViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100004730624D2900D1755A /* TwilightPivotViewController.m */; };
+		A100004B30624D2900D1755A /* TwilightAtriumViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100004D30624D2900D1755A /* TwilightAtriumViewController.m */; };
+		A100005130624D2900D1755A /* TwilightParlorViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100005330624D2900D1755A /* TwilightParlorViewController.m */; };
+		A100005430624D2900D1755A /* TwilightParlorLedgerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100005630624D2900D1755A /* TwilightParlorLedgerViewController.m */; };
+		A100005730624D2900D1755A /* TwilightParlorSettingsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100005930624D2900D1755A /* TwilightParlorSettingsViewController.m */; };
+		A100006130624D2900D1755A /* TwilightParlorReach.m in Sources */ = {isa = PBXBuildFile; fileRef = A100006330624D2900D1755A /* TwilightParlorReach.m */; };
+		A100006430624D2900D1755A /* TwilightAtriumSignalRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = A100006630624D2900D1755A /* TwilightAtriumSignalRecord.m */; };
+		A100006730624D2900D1755A /* TwilightParlorLedgerRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = A100006930624D2900D1755A /* TwilightParlorLedgerRecord.m */; };
+		A100006A30624D2900D1755A /* TwilightRemotePortrait.m in Sources */ = {isa = PBXBuildFile; fileRef = A100006C30624D2900D1755A /* TwilightRemotePortrait.m */; };
+		A100007130624D2900D1755A /* TwilightExploreViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100007330624D2900D1755A /* TwilightExploreViewController.m */; };
+		A100007430624D2900D1755A /* TwilightExploreSignalDetailViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100007630624D2900D1755A /* TwilightExploreSignalDetailViewController.m */; };
+		A100007730624D2900D1755A /* TwilightCircleViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100007930624D2900D1755A /* TwilightCircleViewController.m */; };
+		A100007A30624D2900D1755A /* TwilightCircleFindAllyViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100007C30624D2900D1755A /* TwilightCircleFindAllyViewController.m */; };
+		A100007D30624D2900D1755A /* TwilightCircleContactsLaneViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100007F30624D2900D1755A /* TwilightCircleContactsLaneViewController.m */; };
+		A100008030624D2900D1755A /* TwilightForgeEnrollmentDraft.m in Sources */ = {isa = PBXBuildFile; fileRef = A100008230624D2900D1755A /* TwilightForgeEnrollmentDraft.m */; };
+		A100008130624D2900D1755A /* TwilightForgeEnrollmentOrbit.m in Sources */ = {isa = PBXBuildFile; fileRef = A100008330624D2900D1755A /* TwilightForgeEnrollmentOrbit.m */; };
+		A100008630624D2900D1755A /* TwilightCovenantCorpus.m in Sources */ = {isa = PBXBuildFile; fileRef = A100008830624D2900D1755A /* TwilightCovenantCorpus.m */; };
+		A100008730624D2900D1755A /* TwilightCovenantDocumentViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100008930624D2900D1755A /* TwilightCovenantDocumentViewController.m */; };
+		A100008E30624D2900D1755A /* ReturningMemberViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100008D30624D2900D1755A /* ReturningMemberViewController.m */; };
+		A100009230624D2900D1755A /* TwilightCircleAllyRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = A100009130624D2900D1755A /* TwilightCircleAllyRecord.m */; };
+		A100009430624D2900D1755A /* TwilightCircleMomentsSignalCell.m in Sources */ = {isa = PBXBuildFile; fileRef = A100009630624D2900D1755A /* TwilightCircleMomentsSignalCell.m */; };
+		A100009730624D2900D1755A /* TwilightAtriumMurmurRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = A100009A30624D2900D1755A /* TwilightAtriumMurmurRecord.m */; };
+		A100009830624D2900D1755A /* TwilightCircleMurmurCell.m in Sources */ = {isa = PBXBuildFile; fileRef = A100009B30624D2900D1755A /* TwilightCircleMurmurCell.m */; };
+		A100009930624D2900D1755A /* TwilightCircleSignalDetailViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100009C30624D2900D1755A /* TwilightCircleSignalDetailViewController.m */; };
+		A10000A030624D2900D1755A /* TwilightCircleAllyProfileViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000A330624D2900D1755A /* TwilightCircleAllyProfileViewController.m */; };
+		A10000A130624D2900D1755A /* TwilightCircleAllyProfileSignalCell.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000A530624D2900D1755A /* TwilightCircleAllyProfileSignalCell.m */; };
+		A10000A630624D2900D1755A /* TwilightCircleAllyIntroKindSheetViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000A830624D2900D1755A /* TwilightCircleAllyIntroKindSheetViewController.m */; };
+		A10000AC30624D2900D1755A /* TwilightCircleMomentsComposeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000AB30624D2900D1755A /* TwilightCircleMomentsComposeViewController.m */; };
+		A10000AD30624D2900D1755A /* PhotosUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000AE30624D2900D1755A /* PhotosUI.framework */; };
+		A10000AF30624D2900D1755A /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000B030624D2900D1755A /* AVFoundation.framework */; };
+		A10000B130624D2900D1755A /* TwilightCircleMediaSheetViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000B330624D2900D1755A /* TwilightCircleMediaSheetViewController.m */; };
+		A10000B430624D2900D1755A /* TwilightMessageViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000B630624D2900D1755A /* TwilightMessageViewController.m */; };
+		A10000B730624D2900D1755A /* TwilightRelayThreadRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000B930624D2900D1755A /* TwilightRelayThreadRecord.m */; };
+		A10000B830624D2900D1755A /* TwilightMessageThreadCell.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000BA30624D2900D1755A /* TwilightMessageThreadCell.m */; };
+		A10000BB10624D2900D1755A /* TwilightRelayLineRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000BB30624D2900D1755A /* TwilightRelayLineRecord.m */; };
+		A10000BB20624D2900D1755A /* TwilightRelayChatMessageCell.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000BB50624D2900D1755A /* TwilightRelayChatMessageCell.m */; };
+		A10000BB40624D2900D1755A /* TwilightRelayChatViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000BB70624D2900D1755A /* TwilightRelayChatViewController.m */; };
+		A10000BC30624D2900D1755A /* TwilightChoiceSheetOption.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000BE30624D2900D1755A /* TwilightChoiceSheetOption.m */; };
+		A10000BD30624D2900D1755A /* TwilightChoiceSheetViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000C030624D2900D1755A /* TwilightChoiceSheetViewController.m */; };
+		A10000C630624D2900D1755A /* TwilightUserReportViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000C330624D2900D1755A /* TwilightUserReportViewController.m */; };
+		A10000C730624D2900D1755A /* TwilightUserReportReasonCell.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000C530624D2900D1755A /* TwilightUserReportReasonCell.m */; };
+		A10000C830624D2900D1755A /* TwilightParlorFoyerRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000CA30624D2900D1755A /* TwilightParlorFoyerRecord.m */; };
+		A10000CB30624D2900D1755A /* TwilightParlorAboutRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000CD30624D2900D1755A /* TwilightParlorAboutRecord.m */; };
+		A10000CE30624D2900D1755A /* TwilightParlorLedgerCopy.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000D030624D2900D1755A /* TwilightParlorLedgerCopy.m */; };
+		A10000D130624D2900D1755A /* TwilightParlorPremiumViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000D330624D2900D1755A /* TwilightParlorPremiumViewController.m */; };
+		A10000D630624D2900D1755A /* TwilightParlorBlocklistViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000D530624D2900D1755A /* TwilightParlorBlocklistViewController.m */; };
+		A10000E130624D2900D1755A /* TwilightAtriumFeedCandidateRecord.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000E330624D2900D1755A /* TwilightAtriumFeedCandidateRecord.m */; };
+		A10000E430624D2900D1755A /* TwilightWorldLaneViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000E630624D2900D1755A /* TwilightWorldLaneViewController.m */; };
+		A10000F130624D2900D1755A /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000F230624D2900D1755A /* WebKit.framework */; };
+		A10000F630624D2900D1755A /* WorldLane in Resources */ = {isa = PBXBuildFile; fileRef = A10000F730624D2900D1755A /* WorldLane */; };
+		A10000F830624D2900D1755A /* TwilightSystemNoticeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000FA30624D2900D1755A /* TwilightSystemNoticeViewController.m */; };
+		A10000F930624D2900D1755A /* TwilightSystemNoticeCell.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000FB30624D2900D1755A /* TwilightSystemNoticeCell.m */; };
+		A100010230624D2900D1755A /* TwilightParlorAccountPurgeSheetViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100010130624D2900D1755A /* TwilightParlorAccountPurgeSheetViewController.m */; };
+		A100010530624D2900D1755A /* TwilightEULASheetViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100010430624D2900D1755A /* TwilightEULASheetViewController.m */; };
+		A100011030624D2900D1755A /* KinshipInviteCodeSheetViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100011230624D2900D1755A /* KinshipInviteCodeSheetViewController.m */; };
+		A100011330624D2900D1755A /* TwilightKinshipInviteSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = A100011530624D2900D1755A /* TwilightKinshipInviteSupport.m */; };
+		A100011A30624D2900D1755A /* TwilightParlorPeerModeration.m in Sources */ = {isa = PBXBuildFile; fileRef = A100011C30624D2900D1755A /* TwilightParlorPeerModeration.m */; };
+		A100012030624D2900D1755A /* TwilightCircleNameSearchViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100012230624D2900D1755A /* TwilightCircleNameSearchViewController.m */; };
+		A100012A30624D2900D1755A /* TwilightRelayCallViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100012C30624D2900D1755A /* TwilightRelayCallViewController.m */; };
+		A100013030624D2900D1755A /* TwilightPremiumStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100013130624D2900D1755A /* TwilightPremiumStore.swift */; };
+		A100013430624D2900D1755A /* TwilightSignalMotionPlayerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100013530624D2900D1755A /* TwilightSignalMotionPlayerViewController.m */; };
+		A100013A30624D2900D1755A /* TwilightIntroQuotaSheetViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100013B30624D2900D1755A /* TwilightIntroQuotaSheetViewController.m */; };
+		A100013D30624D2900D1755A /* TwilightCircleIntroHueLegendViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100013E30624D2900D1755A /* TwilightCircleIntroHueLegendViewController.m */; };
+		A100014030624D2900D1755A /* TwilightBlankEditing.m in Sources */ = {isa = PBXBuildFile; fileRef = A100014130624D2900D1755A /* TwilightBlankEditing.m */; };
+		A100015A30624D2900D1755A /* TwilightAllyRequestLaneViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100015C30624D2900D1755A /* TwilightAllyRequestLaneViewController.m */; };
+		A1000E0130624D2900D1755A /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A1000E1230624D2900D1755A /* Localizable.strings */; };
+		A1000E0230624D2900D1755A /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = A1000E2230624D2900D1755A /* InfoPlist.strings */; };
+		A1000F0130624D2900D1755A /* TwilightFlowScrollStage.m in Sources */ = {isa = PBXBuildFile; fileRef = A1000F1130624D2900D1755A /* TwilightFlowScrollStage.m */; };
+		D94B0C43E3DEC01543F6F584 /* libPods-MomoMet.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 2AD1FC5D85F5954062D3147B /* libPods-MomoMet.a */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		09F0B51BFD1F5D53A0CCA169 /* Pods-MomoMet.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MomoMet.release.xcconfig"; path = "Target Support Files/Pods-MomoMet/Pods-MomoMet.release.xcconfig"; sourceTree = "<group>"; };
+		2AD1FC5D85F5954062D3147B /* libPods-MomoMet.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-MomoMet.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3EDE652130624D2400D1755A /* MomoMet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MomoMet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3EDE653E30624D2900D1755A /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		3EDE653F30624D2900D1755A /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		3EDE654030624D2900D1755A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3EDE654130624D2900D1755A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3EDE654230624D2900D1755A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		3EDE654430624D2900D1755A /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		3EDE654530624D2900D1755A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		3EDE654730624D2900D1755A /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		3EDE654830624D2900D1755A /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		3EFF63573064C82100E79573 /* moeload.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = moeload.gif; sourceTree = "<group>"; };
+		A100001030624D2900D1755A /* TwilightPreludeViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightPreludeViewController.h; sourceTree = "<group>"; };
+		A100001130624D2900D1755A /* TwilightPreludeViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightPreludeViewController.m; sourceTree = "<group>"; };
+		A100001720624D2900D1755A /* ForgeEnrollmentViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ForgeEnrollmentViewController.h; sourceTree = "<group>"; };
+		A100001730624D2900D1755A /* ForgeEnrollmentViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ForgeEnrollmentViewController.m; sourceTree = "<group>"; };
+		A100001830624D2900D1755A /* OriginSeasonViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OriginSeasonViewController.h; sourceTree = "<group>"; };
+		A100001930624D2900D1755A /* OriginSeasonViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OriginSeasonViewController.m; sourceTree = "<group>"; };
+		A100001A30624D2900D1755A /* RealmHavenViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RealmHavenViewController.h; sourceTree = "<group>"; };
+		A100001B30624D2900D1755A /* RealmHavenViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RealmHavenViewController.m; sourceTree = "<group>"; };
+		A100001C30624D2900D1755A /* KinshipPolarityViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = KinshipPolarityViewController.h; sourceTree = "<group>"; };
+		A100001D30624D2900D1755A /* KinshipPolarityViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = KinshipPolarityViewController.m; sourceTree = "<group>"; };
+		A100001E30624D2900D1755A /* OrdinaryRhythmViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OrdinaryRhythmViewController.h; sourceTree = "<group>"; };
+		A100001F30624D2900D1755A /* OrdinaryRhythmViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OrdinaryRhythmViewController.m; sourceTree = "<group>"; };
+		A100002030624D2900D1755A /* AffinityScopeViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AffinityScopeViewController.h; sourceTree = "<group>"; };
+		A100002130624D2900D1755A /* AffinityScopeViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AffinityScopeViewController.m; sourceTree = "<group>"; };
+		A100002230624D2900D1755A /* CreedIdentityViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CreedIdentityViewController.h; sourceTree = "<group>"; };
+		A100002330624D2900D1755A /* CreedIdentityViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CreedIdentityViewController.m; sourceTree = "<group>"; };
+		A100002430624D2900D1755A /* VintageSpanViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = VintageSpanViewController.h; sourceTree = "<group>"; };
+		A100002530624D2900D1755A /* VintageSpanViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = VintageSpanViewController.m; sourceTree = "<group>"; };
+		A100002630624D2900D1755A /* IntroEchoViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = IntroEchoViewController.h; sourceTree = "<group>"; };
+		A100002730624D2900D1755A /* IntroEchoViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = IntroEchoViewController.m; sourceTree = "<group>"; };
+		A100002830624D2900D1755A /* PortraitForgeViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PortraitForgeViewController.h; sourceTree = "<group>"; };
+		A100002930624D2900D1755A /* PortraitForgeViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PortraitForgeViewController.m; sourceTree = "<group>"; };
+		A100002A30624D2900D1755A /* ForgePhotoWell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ForgePhotoWell.h; sourceTree = "<group>"; };
+		A100002B30624D2900D1755A /* ForgePhotoWell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ForgePhotoWell.m; sourceTree = "<group>"; };
+		A100003130624D2900D1755A /* SparkOfferingSheetViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SparkOfferingSheetViewController.h; sourceTree = "<group>"; };
+		A100003230624D2900D1755A /* SparkOfferingSheetViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SparkOfferingSheetViewController.m; sourceTree = "<group>"; };
+		A100003330624D2900D1755A /* KinshipViaViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = KinshipViaViewController.h; sourceTree = "<group>"; };
+		A100003430624D2900D1755A /* KinshipViaViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = KinshipViaViewController.m; sourceTree = "<group>"; };
+		A100003630624D2900D1755A /* SparkPromptForgeViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SparkPromptForgeViewController.h; sourceTree = "<group>"; };
+		A100003730624D2900D1755A /* SparkPromptForgeViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SparkPromptForgeViewController.m; sourceTree = "<group>"; };
+		A100003930624D2900D1755A /* SparkPromptPickerSheetViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SparkPromptPickerSheetViewController.h; sourceTree = "<group>"; };
+		A100003A30624D2900D1755A /* SparkPromptPickerSheetViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SparkPromptPickerSheetViewController.m; sourceTree = "<group>"; };
+		A100003C30624D2900D1755A /* MoeLoadGifVeil.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MoeLoadGifVeil.h; sourceTree = "<group>"; };
+		A100003D30624D2900D1755A /* MoeLoadGifVeil.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MoeLoadGifVeil.m; sourceTree = "<group>"; };
+		A100004130624D2900D1755A /* KinshipInviteViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = KinshipInviteViewController.h; sourceTree = "<group>"; };
+		A100004230624D2900D1755A /* KinshipInviteViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = KinshipInviteViewController.m; sourceTree = "<group>"; };
+		A100004530624D2900D1755A /* TwilightKeelBar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightKeelBar.h; sourceTree = "<group>"; };
+		A100004630624D2900D1755A /* TwilightKeelBar.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightKeelBar.m; sourceTree = "<group>"; };
+		A100004730624D2900D1755A /* TwilightPivotViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightPivotViewController.m; sourceTree = "<group>"; };
+		A100004A30624D2900D1755A /* TwilightPivotViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightPivotViewController.h; sourceTree = "<group>"; };
+		A100004C30624D2900D1755A /* TwilightAtriumViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightAtriumViewController.h; sourceTree = "<group>"; };
+		A100004D30624D2900D1755A /* TwilightAtriumViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightAtriumViewController.m; sourceTree = "<group>"; };
+		A100005230624D2900D1755A /* TwilightParlorViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightParlorViewController.h; sourceTree = "<group>"; };
+		A100005330624D2900D1755A /* TwilightParlorViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightParlorViewController.m; sourceTree = "<group>"; };
+		A100005530624D2900D1755A /* TwilightParlorLedgerViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightParlorLedgerViewController.h; sourceTree = "<group>"; };
+		A100005630624D2900D1755A /* TwilightParlorLedgerViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightParlorLedgerViewController.m; sourceTree = "<group>"; };
+		A100005830624D2900D1755A /* TwilightParlorSettingsViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightParlorSettingsViewController.h; sourceTree = "<group>"; };
+		A100005930624D2900D1755A /* TwilightParlorSettingsViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightParlorSettingsViewController.m; sourceTree = "<group>"; };
+		A100006230624D2900D1755A /* TwilightParlorReach.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightParlorReach.h; sourceTree = "<group>"; };
+		A100006330624D2900D1755A /* TwilightParlorReach.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightParlorReach.m; sourceTree = "<group>"; };
+		A100006530624D2900D1755A /* TwilightAtriumSignalRecord.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightAtriumSignalRecord.h; sourceTree = "<group>"; };
+		A100006630624D2900D1755A /* TwilightAtriumSignalRecord.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightAtriumSignalRecord.m; sourceTree = "<group>"; };
+		A100006830624D2900D1755A /* TwilightParlorLedgerRecord.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightParlorLedgerRecord.h; sourceTree = "<group>"; };
+		A100006930624D2900D1755A /* TwilightParlorLedgerRecord.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightParlorLedgerRecord.m; sourceTree = "<group>"; };
+		A100006B30624D2900D1755A /* TwilightRemotePortrait.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightRemotePortrait.h; sourceTree = "<group>"; };
+		A100006C30624D2900D1755A /* TwilightRemotePortrait.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightRemotePortrait.m; sourceTree = "<group>"; };
+		A100007230624D2900D1755A /* TwilightExploreViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightExploreViewController.h; sourceTree = "<group>"; };
+		A100007330624D2900D1755A /* TwilightExploreViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightExploreViewController.m; sourceTree = "<group>"; };
+		A100007530624D2900D1755A /* TwilightExploreSignalDetailViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightExploreSignalDetailViewController.h; sourceTree = "<group>"; };
+		A100007630624D2900D1755A /* TwilightExploreSignalDetailViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightExploreSignalDetailViewController.m; sourceTree = "<group>"; };
+		A100007830624D2900D1755A /* TwilightCircleViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCircleViewController.h; sourceTree = "<group>"; };
+		A100007930624D2900D1755A /* TwilightCircleViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCircleViewController.m; sourceTree = "<group>"; };
+		A100007B30624D2900D1755A /* TwilightCircleFindAllyViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCircleFindAllyViewController.h; sourceTree = "<group>"; };
+		A100007C30624D2900D1755A /* TwilightCircleFindAllyViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCircleFindAllyViewController.m; sourceTree = "<group>"; };
+		A100007E30624D2900D1755A /* TwilightCircleContactsLaneViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCircleContactsLaneViewController.h; sourceTree = "<group>"; };
+		A100007F30624D2900D1755A /* TwilightCircleContactsLaneViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCircleContactsLaneViewController.m; sourceTree = "<group>"; };
+		A100008230624D2900D1755A /* TwilightForgeEnrollmentDraft.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightForgeEnrollmentDraft.m; sourceTree = "<group>"; };
+		A100008330624D2900D1755A /* TwilightForgeEnrollmentOrbit.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightForgeEnrollmentOrbit.m; sourceTree = "<group>"; };
+		A100008430624D2900D1755A /* TwilightForgeEnrollmentDraft.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightForgeEnrollmentDraft.h; sourceTree = "<group>"; };
+		A100008530624D2900D1755A /* TwilightForgeEnrollmentOrbit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightForgeEnrollmentOrbit.h; sourceTree = "<group>"; };
+		A100008830624D2900D1755A /* TwilightCovenantCorpus.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCovenantCorpus.m; sourceTree = "<group>"; };
+		A100008930624D2900D1755A /* TwilightCovenantDocumentViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCovenantDocumentViewController.m; sourceTree = "<group>"; };
+		A100008A30624D2900D1755A /* TwilightCovenantDocumentViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCovenantDocumentViewController.h; sourceTree = "<group>"; };
+		A100008B30624D2900D1755A /* TwilightCovenantCorpus.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCovenantCorpus.h; sourceTree = "<group>"; };
+		A100008C30624D2900D1755A /* ReturningMemberViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ReturningMemberViewController.h; sourceTree = "<group>"; };
+		A100008D30624D2900D1755A /* ReturningMemberViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ReturningMemberViewController.m; sourceTree = "<group>"; };
+		A100009030624D2900D1755A /* TwilightCircleAllyRecord.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCircleAllyRecord.h; sourceTree = "<group>"; };
+		A100009130624D2900D1755A /* TwilightCircleAllyRecord.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCircleAllyRecord.m; sourceTree = "<group>"; };
+		A100009530624D2900D1755A /* TwilightCircleMomentsSignalCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCircleMomentsSignalCell.h; sourceTree = "<group>"; };
+		A100009630624D2900D1755A /* TwilightCircleMomentsSignalCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCircleMomentsSignalCell.m; sourceTree = "<group>"; };
+		A100009A30624D2900D1755A /* TwilightAtriumMurmurRecord.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightAtriumMurmurRecord.m; sourceTree = "<group>"; };
+		A100009B10624D2900D1755A /* TwilightCircleMurmurCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCircleMurmurCell.h; sourceTree = "<group>"; };
+		A100009B30624D2900D1755A /* TwilightCircleMurmurCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCircleMurmurCell.m; sourceTree = "<group>"; };
+		A100009B50624D2900D1755A /* TwilightCircleSignalDetailViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCircleSignalDetailViewController.h; sourceTree = "<group>"; };
+		A100009C30624D2900D1755A /* TwilightCircleSignalDetailViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCircleSignalDetailViewController.m; sourceTree = "<group>"; };
+		A100009D30624D2900D1755A /* TwilightAtriumMurmurRecord.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightAtriumMurmurRecord.h; sourceTree = "<group>"; };
+		A10000A230624D2900D1755A /* TwilightCircleAllyProfileViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCircleAllyProfileViewController.h; sourceTree = "<group>"; };
+		A10000A330624D2900D1755A /* TwilightCircleAllyProfileViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCircleAllyProfileViewController.m; sourceTree = "<group>"; };
+		A10000A430624D2900D1755A /* TwilightCircleAllyProfileSignalCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCircleAllyProfileSignalCell.h; sourceTree = "<group>"; };
+		A10000A530624D2900D1755A /* TwilightCircleAllyProfileSignalCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCircleAllyProfileSignalCell.m; sourceTree = "<group>"; };
+		A10000A730624D2900D1755A /* TwilightCircleAllyIntroKindSheetViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCircleAllyIntroKindSheetViewController.h; sourceTree = "<group>"; };
+		A10000A830624D2900D1755A /* TwilightCircleAllyIntroKindSheetViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCircleAllyIntroKindSheetViewController.m; sourceTree = "<group>"; };
+		A10000AA30624D2900D1755A /* TwilightCircleMomentsComposeViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCircleMomentsComposeViewController.h; sourceTree = "<group>"; };
+		A10000AB30624D2900D1755A /* TwilightCircleMomentsComposeViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCircleMomentsComposeViewController.m; sourceTree = "<group>"; };
+		A10000AE30624D2900D1755A /* PhotosUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PhotosUI.framework; path = System/Library/Frameworks/PhotosUI.framework; sourceTree = SDKROOT; };
+		A10000B030624D2900D1755A /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		A10000B230624D2900D1755A /* TwilightCircleMediaSheetViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCircleMediaSheetViewController.h; sourceTree = "<group>"; };
+		A10000B330624D2900D1755A /* TwilightCircleMediaSheetViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCircleMediaSheetViewController.m; sourceTree = "<group>"; };
+		A10000B530624D2900D1755A /* TwilightMessageViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightMessageViewController.h; sourceTree = "<group>"; };
+		A10000B630624D2900D1755A /* TwilightMessageViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightMessageViewController.m; sourceTree = "<group>"; };
+		A10000B930624D2900D1755A /* TwilightRelayThreadRecord.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightRelayThreadRecord.m; sourceTree = "<group>"; };
+		A10000BA10624D2900D1755A /* TwilightMessageThreadCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightMessageThreadCell.h; sourceTree = "<group>"; };
+		A10000BA30624D2900D1755A /* TwilightMessageThreadCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightMessageThreadCell.m; sourceTree = "<group>"; };
+		A10000BB0624D2900D1755A /* TwilightRelayThreadRecord.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightRelayThreadRecord.h; sourceTree = "<group>"; };
+		A10000BB30624D2900D1755A /* TwilightRelayLineRecord.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightRelayLineRecord.m; sourceTree = "<group>"; };
+		A10000BB50624D2900D1755A /* TwilightRelayChatMessageCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightRelayChatMessageCell.m; sourceTree = "<group>"; };
+		A10000BB60624D2900D1755A /* TwilightRelayChatViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightRelayChatViewController.h; sourceTree = "<group>"; };
+		A10000BB70624D2900D1755A /* TwilightRelayChatViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightRelayChatViewController.m; sourceTree = "<group>"; };
+		A10000BB80624D2900D1755A /* TwilightRelayLineRecord.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightRelayLineRecord.h; sourceTree = "<group>"; };
+		A10000BB90624D2900D1755A /* TwilightRelayChatMessageCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightRelayChatMessageCell.h; sourceTree = "<group>"; };
+		A10000BE30624D2900D1755A /* TwilightChoiceSheetOption.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightChoiceSheetOption.m; sourceTree = "<group>"; };
+		A10000BF30624D2900D1755A /* TwilightChoiceSheetViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightChoiceSheetViewController.h; sourceTree = "<group>"; };
+		A10000C030624D2900D1755A /* TwilightChoiceSheetViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightChoiceSheetViewController.m; sourceTree = "<group>"; };
+		A10000C130624D2900D1755A /* TwilightChoiceSheetOption.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightChoiceSheetOption.h; sourceTree = "<group>"; };
+		A10000C230624D2900D1755A /* TwilightUserReportViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightUserReportViewController.h; sourceTree = "<group>"; };
+		A10000C330624D2900D1755A /* TwilightUserReportViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightUserReportViewController.m; sourceTree = "<group>"; };
+		A10000C430624D2900D1755A /* TwilightUserReportReasonCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightUserReportReasonCell.h; sourceTree = "<group>"; };
+		A10000C530624D2900D1755A /* TwilightUserReportReasonCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightUserReportReasonCell.m; sourceTree = "<group>"; };
+		A10000C930624D2900D1755A /* TwilightParlorFoyerRecord.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightParlorFoyerRecord.h; sourceTree = "<group>"; };
+		A10000CA30624D2900D1755A /* TwilightParlorFoyerRecord.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightParlorFoyerRecord.m; sourceTree = "<group>"; };
+		A10000CC30624D2900D1755A /* TwilightParlorAboutRecord.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightParlorAboutRecord.h; sourceTree = "<group>"; };
+		A10000CD30624D2900D1755A /* TwilightParlorAboutRecord.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightParlorAboutRecord.m; sourceTree = "<group>"; };
+		A10000CF30624D2900D1755A /* TwilightParlorLedgerCopy.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightParlorLedgerCopy.h; sourceTree = "<group>"; };
+		A10000D030624D2900D1755A /* TwilightParlorLedgerCopy.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightParlorLedgerCopy.m; sourceTree = "<group>"; };
+		A10000D230624D2900D1755A /* TwilightParlorPremiumViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightParlorPremiumViewController.h; sourceTree = "<group>"; };
+		A10000D330624D2900D1755A /* TwilightParlorPremiumViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightParlorPremiumViewController.m; sourceTree = "<group>"; };
+		A10000D430624D2900D1755A /* TwilightParlorBlocklistViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightParlorBlocklistViewController.h; sourceTree = "<group>"; };
+		A10000D530624D2900D1755A /* TwilightParlorBlocklistViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightParlorBlocklistViewController.m; sourceTree = "<group>"; };
+		A10000E230624D2900D1755A /* TwilightAtriumFeedCandidateRecord.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightAtriumFeedCandidateRecord.h; sourceTree = "<group>"; };
+		A10000E330624D2900D1755A /* TwilightAtriumFeedCandidateRecord.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightAtriumFeedCandidateRecord.m; sourceTree = "<group>"; };
+		A10000E530624D2900D1755A /* TwilightWorldLaneViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightWorldLaneViewController.h; sourceTree = "<group>"; };
+		A10000E630624D2900D1755A /* TwilightWorldLaneViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightWorldLaneViewController.m; sourceTree = "<group>"; };
+		A10000F230624D2900D1755A /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		A10000F730624D2900D1755A /* WorldLane */ = {isa = PBXFileReference; lastKnownFileType = folder; path = WorldLane; sourceTree = "<group>"; };
+		A10000FA30624D2900D1755A /* TwilightSystemNoticeViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightSystemNoticeViewController.m; sourceTree = "<group>"; };
+		A10000FB30624D2900D1755A /* TwilightSystemNoticeCell.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightSystemNoticeCell.m; sourceTree = "<group>"; };
+		A10000FC30624D2900D1755A /* TwilightSystemNoticeCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightSystemNoticeCell.h; sourceTree = "<group>"; };
+		A10000FD30624D2900D1755A /* TwilightSystemNoticeViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightSystemNoticeViewController.h; sourceTree = "<group>"; };
+		A100010030624D2900D1755A /* TwilightParlorAccountPurgeSheetViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightParlorAccountPurgeSheetViewController.h; sourceTree = "<group>"; };
+		A100010130624D2900D1755A /* TwilightParlorAccountPurgeSheetViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightParlorAccountPurgeSheetViewController.m; sourceTree = "<group>"; };
+		A100010330624D2900D1755A /* TwilightEULASheetViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightEULASheetViewController.h; sourceTree = "<group>"; };
+		A100010430624D2900D1755A /* TwilightEULASheetViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightEULASheetViewController.m; sourceTree = "<group>"; };
+		A100011130624D2900D1755A /* KinshipInviteCodeSheetViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = KinshipInviteCodeSheetViewController.h; sourceTree = "<group>"; };
+		A100011230624D2900D1755A /* KinshipInviteCodeSheetViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = KinshipInviteCodeSheetViewController.m; sourceTree = "<group>"; };
+		A100011430624D2900D1755A /* TwilightKinshipInviteSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightKinshipInviteSupport.h; sourceTree = "<group>"; };
+		A100011530624D2900D1755A /* TwilightKinshipInviteSupport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightKinshipInviteSupport.m; sourceTree = "<group>"; };
+		A100011B30624D2900D1755A /* TwilightParlorPeerModeration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightParlorPeerModeration.h; sourceTree = "<group>"; };
+		A100011C30624D2900D1755A /* TwilightParlorPeerModeration.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightParlorPeerModeration.m; sourceTree = "<group>"; };
+		A100012130624D2900D1755A /* TwilightCircleNameSearchViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCircleNameSearchViewController.h; sourceTree = "<group>"; };
+		A100012230624D2900D1755A /* TwilightCircleNameSearchViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCircleNameSearchViewController.m; sourceTree = "<group>"; };
+		A100012B30624D2900D1755A /* TwilightRelayCallViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightRelayCallViewController.h; sourceTree = "<group>"; };
+		A100012C30624D2900D1755A /* TwilightRelayCallViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightRelayCallViewController.m; sourceTree = "<group>"; };
+		A100013130624D2900D1755A /* TwilightPremiumStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TwilightPremiumStore.swift; sourceTree = "<group>"; };
+		A100013230624D2900D1755A /* TwilightPremiumStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightPremiumStore.h; sourceTree = "<group>"; };
+		A100013530624D2900D1755A /* TwilightSignalMotionPlayerViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightSignalMotionPlayerViewController.m; sourceTree = "<group>"; };
+		A100013630624D2900D1755A /* TwilightSignalMotionPlayerViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightSignalMotionPlayerViewController.h; sourceTree = "<group>"; };
+		A100013B30624D2900D1755A /* TwilightIntroQuotaSheetViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightIntroQuotaSheetViewController.m; sourceTree = "<group>"; };
+		A100013C30624D2900D1755A /* TwilightIntroQuotaSheetViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightIntroQuotaSheetViewController.h; sourceTree = "<group>"; };
+		A100013E30624D2900D1755A /* TwilightCircleIntroHueLegendViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightCircleIntroHueLegendViewController.m; sourceTree = "<group>"; };
+		A100013F30624D2900D1755A /* TwilightCircleIntroHueLegendViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightCircleIntroHueLegendViewController.h; sourceTree = "<group>"; };
+		A100014130624D2900D1755A /* TwilightBlankEditing.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightBlankEditing.m; sourceTree = "<group>"; };
+		A100014230624D2900D1755A /* TwilightBlankEditing.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightBlankEditing.h; sourceTree = "<group>"; };
+		A100015B30624D2900D1755A /* TwilightAllyRequestLaneViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightAllyRequestLaneViewController.h; sourceTree = "<group>"; };
+		A100015C30624D2900D1755A /* TwilightAllyRequestLaneViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightAllyRequestLaneViewController.m; sourceTree = "<group>"; };
+		A1000E1030624D2900D1755A /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		A1000E1130624D2900D1755A /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+		A1000E2030624D2900D1755A /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		A1000F1030624D2900D1755A /* TwilightFlowScrollStage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TwilightFlowScrollStage.h; sourceTree = "<group>"; };
+		A1000F1130624D2900D1755A /* TwilightFlowScrollStage.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TwilightFlowScrollStage.m; sourceTree = "<group>"; };
+		D18C36BDF0341483F7071F32 /* Pods-MomoMet.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MomoMet.debug.xcconfig"; path = "Target Support Files/Pods-MomoMet/Pods-MomoMet.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3EDE651E30624D2400D1755A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D94B0C43E3DEC01543F6F584 /* libPods-MomoMet.a in Frameworks */,
+				A10000AD30624D2900D1755A /* PhotosUI.framework in Frameworks */,
+				A10000AF30624D2900D1755A /* AVFoundation.framework in Frameworks */,
+				A10000F130624D2900D1755A /* WebKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3E36B44C307CC2E0006D872D /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				A10000F230624D2900D1755A /* WebKit.framework */,
+				A10000AE30624D2900D1755A /* PhotosUI.framework */,
+				A10000B030624D2900D1755A /* AVFoundation.framework */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		3EDE651830624D2300D1755A = {
+			isa = PBXGroup;
+			children = (
+				3EDE654B30624D2900D1755A /* MomoMet */,
+				3EDE652230624D2400D1755A /* Products */,
+				FCF974636BDE0D8A5F238A3D /* Pods */,
+				D83CC11A46C92685C81B215B /* Frameworks */,
+				3E36B44C307CC2E0006D872D /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		3EDE652230624D2400D1755A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3EDE652130624D2400D1755A /* MomoMet.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3EDE654B30624D2900D1755A /* MomoMet */ = {
+			isa = PBXGroup;
+			children = (
+				3EDE653E30624D2900D1755A /* AppDelegate.h */,
+				3EDE653F30624D2900D1755A /* AppDelegate.m */,
+				3EFF63573064C82100E79573 /* moeload.gif */,
+				3EDE654030624D2900D1755A /* Assets.xcassets */,
+				3EDE654130624D2900D1755A /* Info.plist */,
+				A1000E1230624D2900D1755A /* Localizable.strings */,
+				A1000E2230624D2900D1755A /* InfoPlist.strings */,
+				3EDE654330624D2900D1755A /* LaunchScreen.storyboard */,
+				3EDE654430624D2900D1755A /* main.m */,
+				3EDE654630624D2900D1755A /* Main.storyboard */,
+				3EDE654730624D2900D1755A /* SceneDelegate.h */,
+				3EDE654830624D2900D1755A /* SceneDelegate.m */,
+				A100001030624D2900D1755A /* TwilightPreludeViewController.h */,
+				A100001130624D2900D1755A /* TwilightPreludeViewController.m */,
+				A1000F1030624D2900D1755A /* TwilightFlowScrollStage.h */,
+				A1000F1130624D2900D1755A /* TwilightFlowScrollStage.m */,
+				A100001720624D2900D1755A /* ForgeEnrollmentViewController.h */,
+				A100001730624D2900D1755A /* ForgeEnrollmentViewController.m */,
+				A100008C30624D2900D1755A /* ReturningMemberViewController.h */,
+				A100008D30624D2900D1755A /* ReturningMemberViewController.m */,
+				A100001830624D2900D1755A /* OriginSeasonViewController.h */,
+				A100001930624D2900D1755A /* OriginSeasonViewController.m */,
+				A100001A30624D2900D1755A /* RealmHavenViewController.h */,
+				A100001B30624D2900D1755A /* RealmHavenViewController.m */,
+				A100001C30624D2900D1755A /* KinshipPolarityViewController.h */,
+				A100001D30624D2900D1755A /* KinshipPolarityViewController.m */,
+				A100001E30624D2900D1755A /* OrdinaryRhythmViewController.h */,
+				A100001F30624D2900D1755A /* OrdinaryRhythmViewController.m */,
+				A100002030624D2900D1755A /* AffinityScopeViewController.h */,
+				A100002130624D2900D1755A /* AffinityScopeViewController.m */,
+				A100002230624D2900D1755A /* CreedIdentityViewController.h */,
+				A100002330624D2900D1755A /* CreedIdentityViewController.m */,
+				A100002430624D2900D1755A /* VintageSpanViewController.h */,
+				A100002530624D2900D1755A /* VintageSpanViewController.m */,
+				A100002630624D2900D1755A /* IntroEchoViewController.h */,
+				A100002730624D2900D1755A /* IntroEchoViewController.m */,
+				A100002830624D2900D1755A /* PortraitForgeViewController.h */,
+				A100002930624D2900D1755A /* PortraitForgeViewController.m */,
+				A100002A30624D2900D1755A /* ForgePhotoWell.h */,
+				A100002B30624D2900D1755A /* ForgePhotoWell.m */,
+				A100003130624D2900D1755A /* SparkOfferingSheetViewController.h */,
+				A100003230624D2900D1755A /* SparkOfferingSheetViewController.m */,
+				A100003330624D2900D1755A /* KinshipViaViewController.h */,
+				A100003430624D2900D1755A /* KinshipViaViewController.m */,
+				A100003630624D2900D1755A /* SparkPromptForgeViewController.h */,
+				A100003730624D2900D1755A /* SparkPromptForgeViewController.m */,
+				A100003930624D2900D1755A /* SparkPromptPickerSheetViewController.h */,
+				A100003A30624D2900D1755A /* SparkPromptPickerSheetViewController.m */,
+				A100004130624D2900D1755A /* KinshipInviteViewController.h */,
+				A100004230624D2900D1755A /* KinshipInviteViewController.m */,
+				A100011130624D2900D1755A /* KinshipInviteCodeSheetViewController.h */,
+				A100011230624D2900D1755A /* KinshipInviteCodeSheetViewController.m */,
+				A100011430624D2900D1755A /* TwilightKinshipInviteSupport.h */,
+				A100011530624D2900D1755A /* TwilightKinshipInviteSupport.m */,
+				A100012130624D2900D1755A /* TwilightCircleNameSearchViewController.h */,
+				A100012230624D2900D1755A /* TwilightCircleNameSearchViewController.m */,
+				A100004530624D2900D1755A /* TwilightKeelBar.h */,
+				A100004630624D2900D1755A /* TwilightKeelBar.m */,
+				A100004A30624D2900D1755A /* TwilightPivotViewController.h */,
+				A100004730624D2900D1755A /* TwilightPivotViewController.m */,
+				A100004C30624D2900D1755A /* TwilightAtriumViewController.h */,
+				A100004D30624D2900D1755A /* TwilightAtriumViewController.m */,
+				A10000F730624D2900D1755A /* WorldLane */,
+				A10000E530624D2900D1755A /* TwilightWorldLaneViewController.h */,
+				A10000E630624D2900D1755A /* TwilightWorldLaneViewController.m */,
+				A10000FD30624D2900D1755A /* TwilightSystemNoticeViewController.h */,
+				A10000FA30624D2900D1755A /* TwilightSystemNoticeViewController.m */,
+				A100015B30624D2900D1755A /* TwilightAllyRequestLaneViewController.h */,
+				A100015C30624D2900D1755A /* TwilightAllyRequestLaneViewController.m */,
+				A10000FC30624D2900D1755A /* TwilightSystemNoticeCell.h */,
+				A10000FB30624D2900D1755A /* TwilightSystemNoticeCell.m */,
+				A10000E230624D2900D1755A /* TwilightAtriumFeedCandidateRecord.h */,
+				A10000E330624D2900D1755A /* TwilightAtriumFeedCandidateRecord.m */,
+				A100007230624D2900D1755A /* TwilightExploreViewController.h */,
+				A100007330624D2900D1755A /* TwilightExploreViewController.m */,
+				A100007530624D2900D1755A /* TwilightExploreSignalDetailViewController.h */,
+				A100007630624D2900D1755A /* TwilightExploreSignalDetailViewController.m */,
+				A100007830624D2900D1755A /* TwilightCircleViewController.h */,
+				A100007930624D2900D1755A /* TwilightCircleViewController.m */,
+				A100009030624D2900D1755A /* TwilightCircleAllyRecord.h */,
+				A100009130624D2900D1755A /* TwilightCircleAllyRecord.m */,
+				A100009530624D2900D1755A /* TwilightCircleMomentsSignalCell.h */,
+				A100009630624D2900D1755A /* TwilightCircleMomentsSignalCell.m */,
+				A100009D30624D2900D1755A /* TwilightAtriumMurmurRecord.h */,
+				A100009A30624D2900D1755A /* TwilightAtriumMurmurRecord.m */,
+				A100009B10624D2900D1755A /* TwilightCircleMurmurCell.h */,
+				A100009B30624D2900D1755A /* TwilightCircleMurmurCell.m */,
+				A100009B50624D2900D1755A /* TwilightCircleSignalDetailViewController.h */,
+				A100009C30624D2900D1755A /* TwilightCircleSignalDetailViewController.m */,
+				A10000A230624D2900D1755A /* TwilightCircleAllyProfileViewController.h */,
+				A10000A330624D2900D1755A /* TwilightCircleAllyProfileViewController.m */,
+				A10000A430624D2900D1755A /* TwilightCircleAllyProfileSignalCell.h */,
+				A10000A530624D2900D1755A /* TwilightCircleAllyProfileSignalCell.m */,
+				A10000A730624D2900D1755A /* TwilightCircleAllyIntroKindSheetViewController.h */,
+				A10000A830624D2900D1755A /* TwilightCircleAllyIntroKindSheetViewController.m */,
+				A10000AA30624D2900D1755A /* TwilightCircleMomentsComposeViewController.h */,
+				A10000AB30624D2900D1755A /* TwilightCircleMomentsComposeViewController.m */,
+				A10000B230624D2900D1755A /* TwilightCircleMediaSheetViewController.h */,
+				A10000B330624D2900D1755A /* TwilightCircleMediaSheetViewController.m */,
+				A10000C130624D2900D1755A /* TwilightChoiceSheetOption.h */,
+				A10000BE30624D2900D1755A /* TwilightChoiceSheetOption.m */,
+				A10000BF30624D2900D1755A /* TwilightChoiceSheetViewController.h */,
+				A10000C030624D2900D1755A /* TwilightChoiceSheetViewController.m */,
+				A10000C230624D2900D1755A /* TwilightUserReportViewController.h */,
+				A10000C330624D2900D1755A /* TwilightUserReportViewController.m */,
+				A10000D430624D2900D1755A /* TwilightParlorBlocklistViewController.h */,
+				A10000D530624D2900D1755A /* TwilightParlorBlocklistViewController.m */,
+				A100011B30624D2900D1755A /* TwilightParlorPeerModeration.h */,
+				A100011C30624D2900D1755A /* TwilightParlorPeerModeration.m */,
+				A100012B30624D2900D1755A /* TwilightRelayCallViewController.h */,
+				A100012C30624D2900D1755A /* TwilightRelayCallViewController.m */,
+				A10000C430624D2900D1755A /* TwilightUserReportReasonCell.h */,
+				A10000C530624D2900D1755A /* TwilightUserReportReasonCell.m */,
+				A10000C930624D2900D1755A /* TwilightParlorFoyerRecord.h */,
+				A10000CA30624D2900D1755A /* TwilightParlorFoyerRecord.m */,
+				A10000CC30624D2900D1755A /* TwilightParlorAboutRecord.h */,
+				A10000CD30624D2900D1755A /* TwilightParlorAboutRecord.m */,
+				A10000CF30624D2900D1755A /* TwilightParlorLedgerCopy.h */,
+				A10000D030624D2900D1755A /* TwilightParlorLedgerCopy.m */,
+				A10000D230624D2900D1755A /* TwilightParlorPremiumViewController.h */,
+				A10000D330624D2900D1755A /* TwilightParlorPremiumViewController.m */,
+				A100013130624D2900D1755A /* TwilightPremiumStore.swift */,
+				A100013530624D2900D1755A /* TwilightSignalMotionPlayerViewController.m */,
+				A100013630624D2900D1755A /* TwilightSignalMotionPlayerViewController.h */,
+				A100013B30624D2900D1755A /* TwilightIntroQuotaSheetViewController.m */,
+				A100013C30624D2900D1755A /* TwilightIntroQuotaSheetViewController.h */,
+				A100013E30624D2900D1755A /* TwilightCircleIntroHueLegendViewController.m */,
+				A100013F30624D2900D1755A /* TwilightCircleIntroHueLegendViewController.h */,
+				A100014130624D2900D1755A /* TwilightBlankEditing.m */,
+				A100014230624D2900D1755A /* TwilightBlankEditing.h */,
+				A100013230624D2900D1755A /* TwilightPremiumStore.h */,
+				A10000B530624D2900D1755A /* TwilightMessageViewController.h */,
+				A10000B630624D2900D1755A /* TwilightMessageViewController.m */,
+				A10000BB0624D2900D1755A /* TwilightRelayThreadRecord.h */,
+				A10000B930624D2900D1755A /* TwilightRelayThreadRecord.m */,
+				A10000BA10624D2900D1755A /* TwilightMessageThreadCell.h */,
+				A10000BA30624D2900D1755A /* TwilightMessageThreadCell.m */,
+				A10000BB80624D2900D1755A /* TwilightRelayLineRecord.h */,
+				A10000BB30624D2900D1755A /* TwilightRelayLineRecord.m */,
+				A10000BB90624D2900D1755A /* TwilightRelayChatMessageCell.h */,
+				A10000BB50624D2900D1755A /* TwilightRelayChatMessageCell.m */,
+				A10000BB60624D2900D1755A /* TwilightRelayChatViewController.h */,
+				A10000BB70624D2900D1755A /* TwilightRelayChatViewController.m */,
+				A100007B30624D2900D1755A /* TwilightCircleFindAllyViewController.h */,
+				A100007C30624D2900D1755A /* TwilightCircleFindAllyViewController.m */,
+				A100007E30624D2900D1755A /* TwilightCircleContactsLaneViewController.h */,
+				A100008430624D2900D1755A /* TwilightForgeEnrollmentDraft.h */,
+				A100008230624D2900D1755A /* TwilightForgeEnrollmentDraft.m */,
+				A100008530624D2900D1755A /* TwilightForgeEnrollmentOrbit.h */,
+				A100008330624D2900D1755A /* TwilightForgeEnrollmentOrbit.m */,
+				A100008B30624D2900D1755A /* TwilightCovenantCorpus.h */,
+				A100008830624D2900D1755A /* TwilightCovenantCorpus.m */,
+				A100008A30624D2900D1755A /* TwilightCovenantDocumentViewController.h */,
+				A100008930624D2900D1755A /* TwilightCovenantDocumentViewController.m */,
+				A100007F30624D2900D1755A /* TwilightCircleContactsLaneViewController.m */,
+				A100005230624D2900D1755A /* TwilightParlorViewController.h */,
+				A100005330624D2900D1755A /* TwilightParlorViewController.m */,
+				A100005530624D2900D1755A /* TwilightParlorLedgerViewController.h */,
+				A100005630624D2900D1755A /* TwilightParlorLedgerViewController.m */,
+				A100005830624D2900D1755A /* TwilightParlorSettingsViewController.h */,
+				A100005930624D2900D1755A /* TwilightParlorSettingsViewController.m */,
+				A100010030624D2900D1755A /* TwilightParlorAccountPurgeSheetViewController.h */,
+				A100010130624D2900D1755A /* TwilightParlorAccountPurgeSheetViewController.m */,
+				A100010330624D2900D1755A /* TwilightEULASheetViewController.h */,
+				A100010430624D2900D1755A /* TwilightEULASheetViewController.m */,
+				A100006230624D2900D1755A /* TwilightParlorReach.h */,
+				A100006330624D2900D1755A /* TwilightParlorReach.m */,
+				A100006530624D2900D1755A /* TwilightAtriumSignalRecord.h */,
+				A100006630624D2900D1755A /* TwilightAtriumSignalRecord.m */,
+				A100006830624D2900D1755A /* TwilightParlorLedgerRecord.h */,
+				A100006930624D2900D1755A /* TwilightParlorLedgerRecord.m */,
+				A100006B30624D2900D1755A /* TwilightRemotePortrait.h */,
+				A100006C30624D2900D1755A /* TwilightRemotePortrait.m */,
+				A100003C30624D2900D1755A /* MoeLoadGifVeil.h */,
+				A100003D30624D2900D1755A /* MoeLoadGifVeil.m */,
+			);
+			path = MomoMet;
+			sourceTree = "<group>";
+		};
+		D83CC11A46C92685C81B215B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				2AD1FC5D85F5954062D3147B /* libPods-MomoMet.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		FCF974636BDE0D8A5F238A3D /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				D18C36BDF0341483F7071F32 /* Pods-MomoMet.debug.xcconfig */,
+				09F0B51BFD1F5D53A0CCA169 /* Pods-MomoMet.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3EDE652030624D2400D1755A /* MomoMet */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3EDE653930624D2500D1755A /* Build configuration list for PBXNativeTarget "MomoMet" */;
+			buildPhases = (
+				A0EC080D0EB9B2FECFF57027 /* [CP] Check Pods Manifest.lock */,
+				3EDE651D30624D2400D1755A /* Sources */,
+				3EDE651E30624D2400D1755A /* Frameworks */,
+				3EDE651F30624D2400D1755A /* Resources */,
+				B85D5B2045F59640EB380FC7 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MomoMet;
+			productName = MomoMet;
+			productReference = 3EDE652130624D2400D1755A /* MomoMet.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3EDE651930624D2300D1755A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					3EDE652030624D2400D1755A = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = 3EDE651C30624D2300D1755A /* Build configuration list for PBXProject "MomoMet" */;
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ja,
+				Base,
+			);
+			mainGroup = 3EDE651830624D2300D1755A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3EDE652230624D2400D1755A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3EDE652030624D2400D1755A /* MomoMet */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3EDE651F30624D2400D1755A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000E0130624D2900D1755A /* Localizable.strings in Resources */,
+				A1000E0230624D2900D1755A /* InfoPlist.strings in Resources */,
+				3EDE654C30624D2900D1755A /* Assets.xcassets in Resources */,
+				3EFF63583064C82100E79573 /* moeload.gif in Resources */,
+				3EDE654E30624D2900D1755A /* LaunchScreen.storyboard in Resources */,
+				3EDE654F30624D2900D1755A /* Main.storyboard in Resources */,
+				A10000F630624D2900D1755A /* WorldLane in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A0EC080D0EB9B2FECFF57027 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-MomoMet-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		B85D5B2045F59640EB380FC7 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MomoMet/Pods-MomoMet-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MomoMet/Pods-MomoMet-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-MomoMet/Pods-MomoMet-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3EDE651D30624D2400D1755A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3EDE655030624D2900D1755A /* AppDelegate.m in Sources */,
+				3EDE655130624D2900D1755A /* main.m in Sources */,
+				3EDE655230624D2900D1755A /* SceneDelegate.m in Sources */,
+				A100000130624D2900D1755A /* TwilightPreludeViewController.m in Sources */,
+				A1000F0130624D2900D1755A /* TwilightFlowScrollStage.m in Sources */,
+				A100000730624D2900D1755A /* ForgeEnrollmentViewController.m in Sources */,
+				A100008E30624D2900D1755A /* ReturningMemberViewController.m in Sources */,
+				A100000830624D2900D1755A /* OriginSeasonViewController.m in Sources */,
+				A100000930624D2900D1755A /* RealmHavenViewController.m in Sources */,
+				A100000A30624D2900D1755A /* KinshipPolarityViewController.m in Sources */,
+				A100000B30624D2900D1755A /* OrdinaryRhythmViewController.m in Sources */,
+				A100000C30624D2900D1755A /* AffinityScopeViewController.m in Sources */,
+				A100000D30624D2900D1755A /* CreedIdentityViewController.m in Sources */,
+				A100000E30624D2900D1755A /* VintageSpanViewController.m in Sources */,
+				A100000F30624D2900D1755A /* IntroEchoViewController.m in Sources */,
+				A100002C30624D2900D1755A /* PortraitForgeViewController.m in Sources */,
+				A100002D30624D2900D1755A /* ForgePhotoWell.m in Sources */,
+				A100003030624D2900D1755A /* SparkOfferingSheetViewController.m in Sources */,
+				A100003530624D2900D1755A /* KinshipViaViewController.m in Sources */,
+				A100003830624D2900D1755A /* SparkPromptForgeViewController.m in Sources */,
+				A100003B30624D2900D1755A /* SparkPromptPickerSheetViewController.m in Sources */,
+				A100004030624D2900D1755A /* KinshipInviteViewController.m in Sources */,
+				A100011030624D2900D1755A /* KinshipInviteCodeSheetViewController.m in Sources */,
+				A100011330624D2900D1755A /* TwilightKinshipInviteSupport.m in Sources */,
+				A100012030624D2900D1755A /* TwilightCircleNameSearchViewController.m in Sources */,
+				A100004830624D2900D1755A /* TwilightKeelBar.m in Sources */,
+				A100004930624D2900D1755A /* TwilightPivotViewController.m in Sources */,
+				A100004B30624D2900D1755A /* TwilightAtriumViewController.m in Sources */,
+				A10000E130624D2900D1755A /* TwilightAtriumFeedCandidateRecord.m in Sources */,
+				A100007130624D2900D1755A /* TwilightExploreViewController.m in Sources */,
+				A100007430624D2900D1755A /* TwilightExploreSignalDetailViewController.m in Sources */,
+				A100007730624D2900D1755A /* TwilightCircleViewController.m in Sources */,
+				A100009230624D2900D1755A /* TwilightCircleAllyRecord.m in Sources */,
+				A100009430624D2900D1755A /* TwilightCircleMomentsSignalCell.m in Sources */,
+				A100009730624D2900D1755A /* TwilightAtriumMurmurRecord.m in Sources */,
+				A100009830624D2900D1755A /* TwilightCircleMurmurCell.m in Sources */,
+				A100009930624D2900D1755A /* TwilightCircleSignalDetailViewController.m in Sources */,
+				A10000A030624D2900D1755A /* TwilightCircleAllyProfileViewController.m in Sources */,
+				A10000A130624D2900D1755A /* TwilightCircleAllyProfileSignalCell.m in Sources */,
+				A10000A630624D2900D1755A /* TwilightCircleAllyIntroKindSheetViewController.m in Sources */,
+				A10000AC30624D2900D1755A /* TwilightCircleMomentsComposeViewController.m in Sources */,
+				A10000B130624D2900D1755A /* TwilightCircleMediaSheetViewController.m in Sources */,
+				A10000BC30624D2900D1755A /* TwilightChoiceSheetOption.m in Sources */,
+				A10000BD30624D2900D1755A /* TwilightChoiceSheetViewController.m in Sources */,
+				A10000C630624D2900D1755A /* TwilightUserReportViewController.m in Sources */,
+				A10000D630624D2900D1755A /* TwilightParlorBlocklistViewController.m in Sources */,
+				A100011A30624D2900D1755A /* TwilightParlorPeerModeration.m in Sources */,
+				A100012A30624D2900D1755A /* TwilightRelayCallViewController.m in Sources */,
+				A10000C730624D2900D1755A /* TwilightUserReportReasonCell.m in Sources */,
+				A10000C830624D2900D1755A /* TwilightParlorFoyerRecord.m in Sources */,
+				A10000CB30624D2900D1755A /* TwilightParlorAboutRecord.m in Sources */,
+				A10000CE30624D2900D1755A /* TwilightParlorLedgerCopy.m in Sources */,
+				A10000E430624D2900D1755A /* TwilightWorldLaneViewController.m in Sources */,
+				A10000F830624D2900D1755A /* TwilightSystemNoticeViewController.m in Sources */,
+				A100015A30624D2900D1755A /* TwilightAllyRequestLaneViewController.m in Sources */,
+				A10000F930624D2900D1755A /* TwilightSystemNoticeCell.m in Sources */,
+				A10000D130624D2900D1755A /* TwilightParlorPremiumViewController.m in Sources */,
+				A100013030624D2900D1755A /* TwilightPremiumStore.swift in Sources */,
+				A100013430624D2900D1755A /* TwilightSignalMotionPlayerViewController.m in Sources */,
+				A100013A30624D2900D1755A /* TwilightIntroQuotaSheetViewController.m in Sources */,
+				A100013D30624D2900D1755A /* TwilightCircleIntroHueLegendViewController.m in Sources */,
+				A100014030624D2900D1755A /* TwilightBlankEditing.m in Sources */,
+				A10000B430624D2900D1755A /* TwilightMessageViewController.m in Sources */,
+				A10000B730624D2900D1755A /* TwilightRelayThreadRecord.m in Sources */,
+				A10000B830624D2900D1755A /* TwilightMessageThreadCell.m in Sources */,
+				A10000BB10624D2900D1755A /* TwilightRelayLineRecord.m in Sources */,
+				A10000BB20624D2900D1755A /* TwilightRelayChatMessageCell.m in Sources */,
+				A10000BB40624D2900D1755A /* TwilightRelayChatViewController.m in Sources */,
+				A100007A30624D2900D1755A /* TwilightCircleFindAllyViewController.m in Sources */,
+				A100007D30624D2900D1755A /* TwilightCircleContactsLaneViewController.m in Sources */,
+				A100008030624D2900D1755A /* TwilightForgeEnrollmentDraft.m in Sources */,
+				A100008130624D2900D1755A /* TwilightForgeEnrollmentOrbit.m in Sources */,
+				A100008630624D2900D1755A /* TwilightCovenantCorpus.m in Sources */,
+				A100008730624D2900D1755A /* TwilightCovenantDocumentViewController.m in Sources */,
+				A100005130624D2900D1755A /* TwilightParlorViewController.m in Sources */,
+				A100005430624D2900D1755A /* TwilightParlorLedgerViewController.m in Sources */,
+				A100005730624D2900D1755A /* TwilightParlorSettingsViewController.m in Sources */,
+				A100010230624D2900D1755A /* TwilightParlorAccountPurgeSheetViewController.m in Sources */,
+				A100010530624D2900D1755A /* TwilightEULASheetViewController.m in Sources */,
+				A100006130624D2900D1755A /* TwilightParlorReach.m in Sources */,
+				A100006430624D2900D1755A /* TwilightAtriumSignalRecord.m in Sources */,
+				A100006730624D2900D1755A /* TwilightParlorLedgerRecord.m in Sources */,
+				A100006A30624D2900D1755A /* TwilightRemotePortrait.m in Sources */,
+				A100003E30624D2900D1755A /* MoeLoadGifVeil.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		3EDE654330624D2900D1755A /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3EDE654230624D2900D1755A /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		3EDE654630624D2900D1755A /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3EDE654530624D2900D1755A /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		A1000E1230624D2900D1755A /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A1000E1030624D2900D1755A /* en */,
+				A1000E1130624D2900D1755A /* ja */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		A1000E2230624D2900D1755A /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A1000E2030624D2900D1755A /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		3EDE653A30624D2500D1755A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D18C36BDF0341483F7071F32 /* Pods-MomoMet.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MomoMet/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "モモメット";
+				INFOPLIST_KEY_NSCameraUsageDescription = "投稿に写真や動画を撮影するためにカメラを使用します。";
+				INFOPLIST_KEY_NSContactsUsageDescription = "連絡先を利用して、知り合いを見つけたり、友だちを招待したりできます。連絡先の情報が他のユーザーに公開されることはありません。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "アイスブレイクに音声を追加するためにマイクを使用します。";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "投稿に写真や動画を追加するためにアルバムを使用します。";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.friendship.MomoMet;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		3EDE653B30624D2500D1755A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 09F0B51BFD1F5D53A0CCA169 /* Pods-MomoMet.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MomoMet/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "モモメット";
+				INFOPLIST_KEY_NSCameraUsageDescription = "投稿に写真や動画を撮影するためにカメラを使用します。";
+				INFOPLIST_KEY_NSContactsUsageDescription = "連絡先を利用して、知り合いを見つけたり、友だちを招待したりできます。連絡先の情報が他のユーザーに公開されることはありません。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "アイスブレイクに音声を追加するためにマイクを使用します。";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "投稿に写真や動画を追加するためにアルバムを使用します。";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.friendship.MomoMet;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		3EDE653C30624D2500D1755A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		3EDE653D30624D2500D1755A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3EDE651C30624D2300D1755A /* Build configuration list for PBXProject "MomoMet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3EDE653C30624D2500D1755A /* Debug */,
+				3EDE653D30624D2500D1755A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3EDE653930624D2500D1755A /* Build configuration list for PBXNativeTarget "MomoMet" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3EDE653A30624D2500D1755A /* Debug */,
+				3EDE653B30624D2500D1755A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3EDE651930624D2300D1755A /* Project object */;
+}
