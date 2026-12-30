@@ -1,1 +1,1 @@
-/* Japanese source language. Missing keys fall back to the Japanese text. */
+/* 未提供翻译时直接显示日文原文。 */

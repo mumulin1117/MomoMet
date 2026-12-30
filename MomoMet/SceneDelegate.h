@@ -1,17 +1,10 @@
-//
-//  SceneDelegate.h
-//  MomoMet
-//
-//  Created by MomoMet on 2026/9/22.
-//
-
 #import <UIKit/UIKit.h>
 
 @interface SceneDelegate : UIResponder <UIWindowSceneDelegate>
 
-@property (strong, nonatomic) UIWindow * window;
+@property (strong, nonatomic, nullable) UIWindow *window;
 
-/// Swaps the window root between main tabs (signed in) and the prelude login stack (signed out).
+/// 按当前登录状态切换到首页或欢迎页。
 + (void)applyTwilightRootForCurrentSessionInWindow:(nullable UIWindow *)window;
 
 @end

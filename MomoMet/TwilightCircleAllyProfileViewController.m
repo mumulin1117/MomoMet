@@ -525,7 +525,6 @@ static NSString *AllyProfileStatCaption(NSInteger count) {
     thread.parlorName = self.ledger.parlorName.length > 0 ? self.ledger.parlorName : peerMark;
     thread.portrait = self.ledger.portrait;
     thread.callPortrait = self.ledger.callPortrait;
-    thread.kinship = self.ledger.kinship;
     thread.relayLineKind = @"whisper";
     TwilightRelayChatViewController *chat = [[TwilightRelayChatViewController alloc] initWithThreadRecord:thread];
     [self.navigationController pushViewController:chat animated:YES];

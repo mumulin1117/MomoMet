@@ -2,8 +2,6 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
-FOUNDATION_EXPORT NSString * const TwilightParlorActiveLedgerVaultKey;
-FOUNDATION_EXPORT NSString * const TwilightParlorReachErrorDomain;
 FOUNDATION_EXPORT NSString *TwilightParlorReachLocalizedError(NSString *code);
 
 @class TwilightParlorLedgerRecord;
@@ -21,7 +19,7 @@ FOUNDATION_EXPORT NSString *TwilightParlorReachLocalizedError(NSString *code);
 
 + (instancetype)shared;
 
-/// Persisted login identity (`ledgerMark` from enrollment). Same key as `TwilightParlorActiveLedgerVaultKey`.
+/// 返回本地保存的当前账号标识。
 - (nullable NSString *)activeLedgerMark;
 - (void)persistActiveLedgerMark:(NSString *)ledgerMark;
 - (void)clearActiveLedgerSession;
@@ -56,7 +54,7 @@ FOUNDATION_EXPORT NSString *TwilightParlorReachLocalizedError(NSString *code);
                                   decision:(NSString *)decision
                                 completion:(void (^)(NSArray<NSDictionary *> * _Nullable requests, NSError * _Nullable error))completion;
 - (void)fetchAtriumSignalsWithCompletion:(void (^)(NSArray<TwilightAtriumSignalRecord *> * _Nullable signals, NSError * _Nullable error))completion;
-/// scope: @"discover" (default) or @"friends". Ignored when ledgerMark is nil.
+/// 默认读取 discover，也可指定 friends。未提供账号标识时忽略范围。
 - (void)fetchAtriumSignalsWithLedgerMark:(nullable NSString *)ledgerMark
                                    scope:(nullable NSString *)scope
                               completion:(void (^)(NSArray<TwilightAtriumSignalRecord *> * _Nullable signals, NSError * _Nullable error))completion;
@@ -83,14 +81,14 @@ FOUNDATION_EXPORT NSString *TwilightParlorReachLocalizedError(NSString *code);
                              murmurBody:(NSString *)murmurBody
                              completion:(void (^)(TwilightAtriumMurmurRecord * _Nullable murmur, NSError * _Nullable error))completion;
 
-/// `lane`: `cover` (default) or `portrait`. Multipart field `frame`.
+/// 图片使用 frame 字段上传，默认用途为 cover，头像使用 portrait。
 - (void)uploadVintageFrameWithLane:(NSString *)lane
                             fileData:(NSData *)fileData
                             fileName:(NSString *)fileName
                             mimeType:(NSString *)mimeType
                           completion:(void (^)(NSString * _Nullable frameURL, NSString * _Nullable framePath, NSError * _Nullable error))completion;
 
-/// Multipart field `motion` (mp4/mov).
+/// 视频使用 motion 字段上传，支持 mp4 和 mov。
 - (void)uploadVintageMotionWithFileData:(NSData *)fileData
                                fileName:(NSString *)fileName
                              completion:(void (^)(NSString * _Nullable motionURL, NSString * _Nullable motionPath, NSError * _Nullable error))completion;
@@ -105,7 +103,7 @@ FOUNDATION_EXPORT NSString *TwilightParlorReachLocalizedError(NSString *code);
                             completion:(void (^)(TwilightAtriumSignalRecord * _Nullable signal, NSError * _Nullable error))completion;
 
 - (void)summonForgeEnrollmentWithDraft:(TwilightForgeEnrollmentDraft *)draft
-                             completion:(void (^)(NSString * _Nullable sessionMark, TwilightParlorLedgerRecord * _Nullable ledger, NSError * _Nullable error))completion;
+                             completion:(void (^)(TwilightParlorLedgerRecord * _Nullable ledger, NSError * _Nullable error))completion;
 
 - (void)returnPreludeWithRelayChannel:(NSString *)relayChannel
                            innerLatch:(NSString *)innerLatch

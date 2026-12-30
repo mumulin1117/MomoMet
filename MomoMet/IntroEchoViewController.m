@@ -314,16 +314,9 @@
     [self.view endEditing:YES];
     TwilightForgeEnrollmentDraft *draft = self.navigationController.forgeEnrollmentDraft;
     draft.echo = [self.echoChannel.text stringByTrimmingCharactersInSet:[NSCharacterSet whitespaceAndNewlineCharacterSet]];
-    NSString *validation = [draft validationMessageBeforeSummon];
-    if (validation.length > 0) {
-        UIAlertController *alert = [UIAlertController alertControllerWithTitle:nil message:validation preferredStyle:UIAlertControllerStyleAlert];
-        [alert addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:nil]];
-        [self presentViewController:alert animated:YES completion:nil];
-        return;
-    }
     sender.enabled = NO;
     [self presentMoeLoadVeil];
-    [[TwilightParlorReach shared] summonForgeEnrollmentWithDraft:draft completion:^(NSString *sessionMark, TwilightParlorLedgerRecord *ledgerRecord, NSError *error) {
+    [[TwilightParlorReach shared] summonForgeEnrollmentWithDraft:draft completion:^(TwilightParlorLedgerRecord *ledgerRecord, NSError *error) {
         [self dismissMoeLoadVeil];
         sender.enabled = YES;
         if (error) {
@@ -332,9 +325,7 @@
             [self presentViewController:alert animated:YES completion:nil];
             return;
         }
-        if (ledgerRecord.ledgerMark.length > 0) {
-            [[TwilightParlorReach shared] persistActiveLedgerMark:ledgerRecord.ledgerMark];
-        }
+        [[TwilightParlorReach shared] persistActiveLedgerMark:ledgerRecord.ledgerMark];
         PortraitForgeViewController *forge = [[PortraitForgeViewController alloc] init];
         [self.navigationController pushViewController:forge animated:YES];
     }];

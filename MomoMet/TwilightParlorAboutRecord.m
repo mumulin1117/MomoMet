@@ -11,7 +11,6 @@
 
 + (instancetype)recordWithDictionary:(NSDictionary *)dictionary {
     TwilightParlorAboutRecord *record = [[TwilightParlorAboutRecord alloc] init];
-    record.ledgerMark = [dictionary[@"ledgerMark"] isKindOfClass:[NSString class]] ? dictionary[@"ledgerMark"] : @"";
     record.parlorName = [dictionary[@"parlorName"] isKindOfClass:[NSString class]] ? dictionary[@"parlorName"] : nil;
     record.originDay = [dictionary[@"originDay"] isKindOfClass:[NSString class]] ? dictionary[@"originDay"] : nil;
     if (dictionary[@"originYears"] != nil && dictionary[@"originYears"] != [NSNull null]) {

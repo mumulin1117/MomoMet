@@ -9,12 +9,6 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, assign) BOOL covenantSealed;
 @property (nonatomic, copy, nullable) NSString *originDay;
 @property (nonatomic, copy, nullable) NSString *haven;
-@property (nonatomic, copy, nullable) NSString *kinship;
-@property (nonatomic, copy, nullable) NSString *rhythm;
-@property (nonatomic, copy, nullable) NSString *affinity;
-@property (nonatomic, copy, nullable) NSString *creed;
-@property (nonatomic, assign) NSInteger vintageLower;
-@property (nonatomic, assign) NSInteger vintageUpper;
 @property (nonatomic, copy, nullable) NSString *echo;
 
 - (NSDictionary *)parlorSummonPayload;

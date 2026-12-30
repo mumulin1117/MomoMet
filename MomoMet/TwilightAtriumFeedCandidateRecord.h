@@ -19,10 +19,10 @@ NS_ASSUME_NONNULL_BEGIN
 
 - (NSString *)circleSearchSubtitle;
 
-/// Picks the user's icebreak post when present; otherwise the oldest atrium signal.
+/// 优先选取破冰动态，缺少时选取最早发布的动态。
 + (TwilightAtriumSignalRecord *)preferredIcebreakSignalFromSignals:(NSArray<TwilightAtriumSignalRecord *> *)signals;
 
-/// Applies おすすめ lane recommender fields from the feed card onto a fetched signal.
+/// 将推荐卡片中的推荐人信息补充到已加载的动态。
 - (void)applyFeedRecommendationContextToSignal:(TwilightAtriumSignalRecord *)signal;
 
 @end

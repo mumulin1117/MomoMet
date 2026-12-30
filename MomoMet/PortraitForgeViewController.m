@@ -1,4 +1,5 @@
 #import "PortraitForgeViewController.h"
+#import "SceneDelegate.h"
 #import "TwilightFlowScrollStage.h"
 #import "ForgePhotoWell.h"
 #import "SparkOfferingSheetViewController.h"
@@ -142,6 +143,7 @@
     [allyPlate addTarget:self action:@selector(allyPlateTouched:) forControlEvents:UIControlEventTouchUpInside];
     UIButton *completePlate = [self filledForgePlateWithTitle:NSLocalizedString(@"完了してネットワークを作る", nil)
                                                         image:[UIImage imageNamed:@"orbit-forward"]];
+    [completePlate addTarget:self action:@selector(ascendToTwilightPivot) forControlEvents:UIControlEventTouchUpInside];
 
     UIStackView *photoSummonStack = [[UIStackView alloc] initWithArrangedSubviews:@[lensHalo, photoSummon]];
     photoSummonStack.translatesAutoresizingMaskIntoConstraints = NO;
@@ -279,6 +281,18 @@
     [self.navigationController popViewControllerAnimated:YES];
 }
 
+- (void)ascendToTwilightPivot {
+    if (![[TwilightParlorReach shared] hasActiveLedgerSession]) {
+        [self presentForgePortraitAlert:NSLocalizedString(@"アカウント情報を取得できませんでした。", nil)];
+        return;
+    }
+
+    // 注册已在自我介绍页完成，沿用登录后的首页切换逻辑。
+    UIWindow *hostWindow = self.view.window;
+    [SceneDelegate applyTwilightRootForCurrentSessionInWindow:hostWindow];
+    [hostWindow makeKeyAndVisible];
+}
+
 - (void)reloadForgePortraitsFromParlor {
     NSString *ledgerMark = [[TwilightParlorReach shared] activeLedgerMark];
     if (ledgerMark.length == 0) {
@@ -333,18 +347,10 @@
 }
 
 - (void)presentForgePortraitAlbumPicker {
-    if (@available(iOS 14.0, *)) {
-        PHPickerConfiguration *config = [[PHPickerConfiguration alloc] init];
-        config.filter = [PHPickerFilter imagesFilter];
-        config.selectionLimit = 1;
-        PHPickerViewController *picker = [[PHPickerViewController alloc] initWithConfiguration:config];
-        picker.delegate = self;
-        [self presentViewController:picker animated:YES completion:nil];
-        return;
-    }
-    UIImagePickerController *picker = [[UIImagePickerController alloc] init];
-    picker.sourceType = UIImagePickerControllerSourceTypePhotoLibrary;
-    picker.mediaTypes = @[@"public.image"];
+    PHPickerConfiguration *config = [[PHPickerConfiguration alloc] init];
+    config.filter = [PHPickerFilter imagesFilter];
+    config.selectionLimit = 1;
+    PHPickerViewController *picker = [[PHPickerViewController alloc] initWithConfiguration:config];
     picker.delegate = self;
     [self presentViewController:picker animated:YES completion:nil];
 }
@@ -424,7 +430,7 @@
     }];
 }
 
-- (void)picker:(PHPickerViewController *)picker didFinishPicking:(NSArray<PHPickerResult *> *)results API_AVAILABLE(ios(14.0)) {
+- (void)picker:(PHPickerViewController *)picker didFinishPicking:(NSArray<PHPickerResult *> *)results {
     [picker dismissViewControllerAnimated:YES completion:nil];
     PHPickerResult *result = results.firstObject;
     if (!result) {

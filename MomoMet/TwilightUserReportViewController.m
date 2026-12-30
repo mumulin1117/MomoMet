@@ -16,8 +16,6 @@ static NSArray<NSString *> *TwilightUserReportReasonTitles(void) {
 
 @interface TwilightUserReportViewController () <UITableViewDataSource, UITableViewDelegate>
 
-@property (nonatomic, copy) NSString *reportedLedgerMark;
-@property (nonatomic, copy, nullable) NSString *reportedParlorName;
 @property (nonatomic, assign) NSInteger selectedReasonIndex;
 
 @property (nonatomic, strong) UITableView *reasonsTable;
@@ -28,17 +26,6 @@ static NSArray<NSString *> *TwilightUserReportReasonTitles(void) {
 @end
 
 @implementation TwilightUserReportViewController
-
-- (instancetype)initWithReportedLedgerMark:(NSString *)ledgerMark
-                                parlorName:(nullable NSString *)parlorName {
-    self = [super initWithNibName:nil bundle:nil];
-    if (self) {
-        _reportedLedgerMark = [ledgerMark copy];
-        _reportedParlorName = [parlorName copy];
-        _selectedReasonIndex = NSNotFound;
-    }
-    return self;
-}
 
 - (UIStatusBarStyle)preferredStatusBarStyle {
     return UIStatusBarStyleLightContent;
@@ -56,6 +43,7 @@ static NSArray<NSString *> *TwilightUserReportReasonTitles(void) {
 
 - (void)viewDidLoad {
     [super viewDidLoad];
+    self.selectedReasonIndex = NSNotFound;
     self.view.backgroundColor = [UIColor colorWithRed:0x11 / 255.0 green:0x11 / 255.0 blue:0x11 / 255.0 alpha:1.0];
     [self stageUserReportCanvas];
     [self refreshSubmitPlateEnabled];

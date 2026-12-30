@@ -1,4 +1,4 @@
-/* English UI copy. Keys are the Japanese source. */
+/* 英文界面以日文原文作为本地化键。 */
 "アイスブレイクを追加" = "Add icebreaker";
 "どんな方法で自分を表現するか選んでください。" = "Pick how you want to show yourself.";
 "プロンプト" = "Prompt";
@@ -52,8 +52,6 @@
 "キリスト教" = "Christianity";
 "ドルーズ派" = "Druze";
 "回答しない" = "Prefer not to say";
-"あなたの宗教的\nアイデンティティは？" = "Your\nfaith?";
-"表示したい相手は、あとで「出会いの設定」から\n変更できます。" = "You can change who you see later\nin discovery settings.";
 "信頼できるつながりを通じた出会い" = "Meet through people you trust";
 "友だちを通じて出会う" = "Meet through friends";
 "はじめる" = "Start";
@@ -82,8 +80,6 @@
 "サブスクリプションを読み込めませんでした。" = "Couldn't load the subscription.";
 "購入の承認を待っています。" = "Waiting for purchase approval.";
 "購入に失敗しました。しばらくしてからお試しください。" = "Purchase failed. Try again in a moment.";
-"希望する年齢" = "Age range";
-"フィードに表示する年齢範囲です。\n両端をドラッグして設定してください。" = "Age range shown in your feed.\nDrag either end to set it.";
 "同意する" = "Agree";
 "プロフィールを作成" = "Create profile";
 "ここに表示される内容が、他の人に見えるプロフィールです。写真を追加して、アイスブレイクにも答えてみましょう。" = "This is the profile others see. Add photos and answer an icebreaker.";
@@ -121,7 +117,6 @@
 "このユーザーを通報する理由を選んでください。運営チームが確認いたします。" = "Choose why you're reporting this user. We'll review it.";
 "通報を受け付けました" = "Report sent";
 "運営チームが内容を確認します。" = "We'll review this.";
-"どんな人と\n出会いたいですか？" = "Who do you\nwant to meet?";
 "すべて" = "Everyone";
 "勉強中" = "Studying";
 "学生" = "Student";
@@ -160,9 +155,6 @@
 "アカウントをお持ちでないですか？" = "New here?";
 "新規登録はこちら" = "Create an account";
 "紹介をお願いする" = "Ask for intro";
-"動画で知る" = "Watch";
-"写真から話そう" = "From a photo";
-"テキスト" = "Text";
 "%@さんからのおすすめ" = "Pick from %@";
 "お願い済み" = "Asked";
 "相手" = "With";
@@ -220,8 +212,6 @@
 "ブロックしたユーザーは、あなたに表示されなくなります。" = "Blocked users no longer appear to you.";
 "%@さんのブロックを解除しますか？" = "Unblock %@?";
 "解除する" = "Unblock";
-"普段は何をしていますか？" = "What do you usually do?";
-"学生、仕事、ギャップイヤーなど、あなたらしい言葉で入力してください。候補をタップするか、自由に入力できます。" = "Studying, work, a gap year, or your own words. Tap a suggestion or type your own.";
 "休日の過ごし方は？" = "How do you spend a day off?";
 "一番好きな旅行先は？" = "Favorite place to travel?";
 "最近ハマっていることは？" = "What are you into lately?";
@@ -349,8 +339,6 @@
 "あなたを通じて友だちにはつながれません。" = "They won't meet friends through you.";
 "選んだ色は友だちには表示されません。" = "The color you pick is not shown to friends.";
 "わかりました" = "OK";
-"共通の友だちが %ld 人" = "%ld mutual friends";
-"共通の友だちはいません" = "No mutual friends";
 "ユーザーをブロック" = "Block user";
 "%@さんをブロックしますか？\nブロックすると、このユーザーはあなたに表示されなくなります。" = "Block %@?\nThey will no longer appear to you.";
 "ブロックする" = "Block";

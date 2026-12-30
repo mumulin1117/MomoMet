@@ -36,7 +36,6 @@ static const CGFloat kAtriumFeedFavorOverhang = 8.0;
 
 @interface TwilightAtriumLaneChip : UIButton
 @property (nonatomic, assign) BOOL laneLit;
-@property (nonatomic, assign) BOOL laneIsDiscover;
 @property (nonatomic, strong) UIStackView *lanePlateRow;
 @end
 
@@ -61,11 +60,6 @@ static const CGFloat kAtriumFeedFavorOverhang = 8.0;
 
 - (void)setLaneLit:(BOOL)laneLit {
     _laneLit = laneLit;
-    [self refreshLanePlateTone];
-}
-
-- (void)setLaneIsDiscover:(BOOL)laneIsDiscover {
-    _laneIsDiscover = laneIsDiscover;
     [self refreshLanePlateTone];
 }
 
@@ -262,7 +256,6 @@ static const CGFloat kAtriumFeedFavorOverhang = 8.0;
 @property (nonatomic, strong) NSLayoutConstraint *allyRequestLaneTopConstraint;
 
 @property (nonatomic, copy) NSArray<TwilightAtriumFeedCandidateRecord *> *feedCandidates;
-@property (nonatomic, copy) NSString *activeFeedLaneKey;
 @property (nonatomic, assign) NSUInteger feedLoadGeneration;
 @property (nonatomic, assign) BOOL atriumAllyCountKnown;
 @property (nonatomic, assign) NSInteger atriumAllyCount;
@@ -291,7 +284,6 @@ static const CGFloat kAtriumFeedFavorOverhang = 8.0;
     self.view.backgroundColor = [UIColor colorWithRed:0x11 / 255.0 green:0x11 / 255.0 blue:0x11 / 255.0 alpha:1.0];
     self.activeLane = TwilightAtriumFeedLaneDiscover;
     self.feedCandidates = @[];
-    self.activeFeedLaneKey = @"discover";
     [self stageTwilightAtriumCanvas];
     [self applyAtriumLaneChrome];
 }
@@ -314,7 +306,6 @@ static const CGFloat kAtriumFeedFavorOverhang = 8.0;
 #pragma mark - Composition
 
 - (void)stageTwilightAtriumCanvas {
-    UIColor *mutedTone = [UIColor colorWithRed:0x8E / 255.0 green:0x8E / 255.0 blue:0x9F / 255.0 alpha:1.0];
     UIColor *pinkTone = [UIColor colorWithRed:0xF4 / 255.0 green:0x4F / 255.0 blue:0x87 / 255.0 alpha:1.0];
     CGFloat plateInset = kAtriumFeedPlateInset;
 
@@ -354,12 +345,10 @@ static const CGFloat kAtriumFeedFavorOverhang = 8.0;
     self.discoverChip = [self atriumLaneChipWithTitle:NSLocalizedString(@"みつける", nil)
                                                glyph:@"twilight-atrium-chip-discover-glyph"
                                                  tag:TwilightAtriumFeedLaneDiscover
-                                     laneIsDiscover:YES
                                              caption:&_discoverChipCaption];
     self.favorChip = [self atriumLaneChipWithTitle:NSLocalizedString(@"おすすめ", nil)
                                              glyph:@"twilight-atrium-chip-favor-glyph"
                                                tag:TwilightAtriumFeedLaneFavor
-                                   laneIsDiscover:NO
                                            caption:&_favorChipCaption];
 
     UICollectionViewFlowLayout *feedLayout = [[UICollectionViewFlowLayout alloc] init];
@@ -742,10 +731,8 @@ static const CGFloat kAtriumFeedFavorOverhang = 8.0;
 - (TwilightAtriumLaneChip *)atriumLaneChipWithTitle:(NSString *)title
                                               glyph:(NSString *)glyphName
                                                 tag:(NSInteger)tag
-                                    laneIsDiscover:(BOOL)laneIsDiscover
                                             caption:(UILabel * __strong *)captionOut {
     TwilightAtriumLaneChip *chip = [[TwilightAtriumLaneChip alloc] init];
-    chip.laneIsDiscover = laneIsDiscover;
     chip.translatesAutoresizingMaskIntoConstraints = NO;
     chip.tag = tag;
     [chip setContentHuggingPriority:UILayoutPriorityRequired forAxis:UILayoutConstraintAxisHorizontal];
@@ -937,9 +924,6 @@ static const CGFloat kAtriumFeedFavorOverhang = 8.0;
             self.inFlightFeedLane = nil;
             BOOL showingLane = [laneKey isEqualToString:[self atriumLaneAPIKey]];
             if (!error) {
-                if (showingLane) {
-                    self.activeFeedLaneKey = laneKey;
-                }
                 [self storeFeedCandidates:parsed forLaneKey:laneKey];
             }
             if (showingLane) {

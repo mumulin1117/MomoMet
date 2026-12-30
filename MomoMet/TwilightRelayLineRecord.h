@@ -4,9 +4,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface TwilightRelayLineRecord : NSObject
 
-@property (nonatomic, copy) NSString *lineMark;
 @property (nonatomic, copy) NSString *ledgerMark;
-@property (nonatomic, copy, nullable) NSString *parlorName;
 @property (nonatomic, copy, nullable) NSString *portrait;
 @property (nonatomic, copy) NSString *lineKind;
 @property (nonatomic, copy, nullable) NSString *lineBody;

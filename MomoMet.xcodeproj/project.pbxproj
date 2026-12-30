@@ -18,11 +18,6 @@
 		A100000730624D2900D1755A /* ForgeEnrollmentViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100001730624D2900D1755A /* ForgeEnrollmentViewController.m */; };
 		A100000830624D2900D1755A /* OriginSeasonViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100001930624D2900D1755A /* OriginSeasonViewController.m */; };
 		A100000930624D2900D1755A /* RealmHavenViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100001B30624D2900D1755A /* RealmHavenViewController.m */; };
-		A100000A30624D2900D1755A /* KinshipPolarityViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100001D30624D2900D1755A /* KinshipPolarityViewController.m */; };
-		A100000B30624D2900D1755A /* OrdinaryRhythmViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100001F30624D2900D1755A /* OrdinaryRhythmViewController.m */; };
-		A100000C30624D2900D1755A /* AffinityScopeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100002130624D2900D1755A /* AffinityScopeViewController.m */; };
-		A100000D30624D2900D1755A /* CreedIdentityViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100002330624D2900D1755A /* CreedIdentityViewController.m */; };
-		A100000E30624D2900D1755A /* VintageSpanViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100002530624D2900D1755A /* VintageSpanViewController.m */; };
 		A100000F30624D2900D1755A /* IntroEchoViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100002730624D2900D1755A /* IntroEchoViewController.m */; };
 		A100002C30624D2900D1755A /* PortraitForgeViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A100002930624D2900D1755A /* PortraitForgeViewController.m */; };
 		A100002D30624D2900D1755A /* ForgePhotoWell.m in Sources */ = {isa = PBXBuildFile; fileRef = A100002B30624D2900D1755A /* ForgePhotoWell.m */; };
@@ -126,16 +121,6 @@
 		A100001930624D2900D1755A /* OriginSeasonViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OriginSeasonViewController.m; sourceTree = "<group>"; };
 		A100001A30624D2900D1755A /* RealmHavenViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RealmHavenViewController.h; sourceTree = "<group>"; };
 		A100001B30624D2900D1755A /* RealmHavenViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RealmHavenViewController.m; sourceTree = "<group>"; };
-		A100001C30624D2900D1755A /* KinshipPolarityViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = KinshipPolarityViewController.h; sourceTree = "<group>"; };
-		A100001D30624D2900D1755A /* KinshipPolarityViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = KinshipPolarityViewController.m; sourceTree = "<group>"; };
-		A100001E30624D2900D1755A /* OrdinaryRhythmViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OrdinaryRhythmViewController.h; sourceTree = "<group>"; };
-		A100001F30624D2900D1755A /* OrdinaryRhythmViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OrdinaryRhythmViewController.m; sourceTree = "<group>"; };
-		A100002030624D2900D1755A /* AffinityScopeViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AffinityScopeViewController.h; sourceTree = "<group>"; };
-		A100002130624D2900D1755A /* AffinityScopeViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AffinityScopeViewController.m; sourceTree = "<group>"; };
-		A100002230624D2900D1755A /* CreedIdentityViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CreedIdentityViewController.h; sourceTree = "<group>"; };
-		A100002330624D2900D1755A /* CreedIdentityViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CreedIdentityViewController.m; sourceTree = "<group>"; };
-		A100002430624D2900D1755A /* VintageSpanViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = VintageSpanViewController.h; sourceTree = "<group>"; };
-		A100002530624D2900D1755A /* VintageSpanViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = VintageSpanViewController.m; sourceTree = "<group>"; };
 		A100002630624D2900D1755A /* IntroEchoViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = IntroEchoViewController.h; sourceTree = "<group>"; };
 		A100002730624D2900D1755A /* IntroEchoViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = IntroEchoViewController.m; sourceTree = "<group>"; };
 		A100002830624D2900D1755A /* PortraitForgeViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PortraitForgeViewController.h; sourceTree = "<group>"; };
@@ -361,16 +346,6 @@
 				A100001930624D2900D1755A /* OriginSeasonViewController.m */,
 				A100001A30624D2900D1755A /* RealmHavenViewController.h */,
 				A100001B30624D2900D1755A /* RealmHavenViewController.m */,
-				A100001C30624D2900D1755A /* KinshipPolarityViewController.h */,
-				A100001D30624D2900D1755A /* KinshipPolarityViewController.m */,
-				A100001E30624D2900D1755A /* OrdinaryRhythmViewController.h */,
-				A100001F30624D2900D1755A /* OrdinaryRhythmViewController.m */,
-				A100002030624D2900D1755A /* AffinityScopeViewController.h */,
-				A100002130624D2900D1755A /* AffinityScopeViewController.m */,
-				A100002230624D2900D1755A /* CreedIdentityViewController.h */,
-				A100002330624D2900D1755A /* CreedIdentityViewController.m */,
-				A100002430624D2900D1755A /* VintageSpanViewController.h */,
-				A100002530624D2900D1755A /* VintageSpanViewController.m */,
 				A100002630624D2900D1755A /* IntroEchoViewController.h */,
 				A100002730624D2900D1755A /* IntroEchoViewController.m */,
 				A100002830624D2900D1755A /* PortraitForgeViewController.h */,
@@ -666,11 +641,6 @@
 				A100008E30624D2900D1755A /* ReturningMemberViewController.m in Sources */,
 				A100000830624D2900D1755A /* OriginSeasonViewController.m in Sources */,
 				A100000930624D2900D1755A /* RealmHavenViewController.m in Sources */,
-				A100000A30624D2900D1755A /* KinshipPolarityViewController.m in Sources */,
-				A100000B30624D2900D1755A /* OrdinaryRhythmViewController.m in Sources */,
-				A100000C30624D2900D1755A /* AffinityScopeViewController.m in Sources */,
-				A100000D30624D2900D1755A /* CreedIdentityViewController.m in Sources */,
-				A100000E30624D2900D1755A /* VintageSpanViewController.m in Sources */,
 				A100000F30624D2900D1755A /* IntroEchoViewController.m in Sources */,
 				A100002C30624D2900D1755A /* PortraitForgeViewController.m in Sources */,
 				A100002D30624D2900D1755A /* ForgePhotoWell.m in Sources */,

@@ -7,10 +7,6 @@ static UIColor *TwilightContactsPinkTone(void) {
     return [UIColor colorWithRed:0xF4 / 255.0 green:0x4F / 255.0 blue:0x87 / 255.0 alpha:1.0];
 }
 
-static UIColor *TwilightContactsMutedTone(void) {
-    return [UIColor colorWithRed:0x8E / 255.0 green:0x8A / 255.0 blue:0x9A / 255.0 alpha:1.0];
-}
-
 static UIColor *TwilightContactsCardTone(void) {
     return [UIColor colorWithRed:1.0 green:1.0 blue:1.0 alpha:0.06];
 }
@@ -165,16 +161,14 @@ static CGFloat const kTwilightContactsSectionLetterBottom = 12.0;
     self.cardPlate.backgroundColor = TwilightContactsCardTone();
     self.cardPlate.layer.cornerRadius = kTwilightContactsCardRadius;
     self.cardPlate.layer.masksToBounds = YES;
-    if (@available(iOS 11.0, *)) {
-        CACornerMask corners = 0;
-        if (isTop) {
-            corners |= kCALayerMinXMinYCorner | kCALayerMaxXMinYCorner;
-        }
-        if (isBottom) {
-            corners |= kCALayerMinXMaxYCorner | kCALayerMaxXMaxYCorner;
-        }
-        self.cardPlate.layer.maskedCorners = corners;
+    CACornerMask corners = 0;
+    if (isTop) {
+        corners |= kCALayerMinXMinYCorner | kCALayerMaxXMinYCorner;
     }
+    if (isBottom) {
+        corners |= kCALayerMinXMaxYCorner | kCALayerMaxXMaxYCorner;
+    }
+    self.cardPlate.layer.maskedCorners = corners;
 }
 
 @end
@@ -236,9 +230,7 @@ static CGFloat const kTwilightContactsSectionLetterBottom = 12.0;
     self.contactsTable.estimatedSectionHeaderHeight = kTwilightContactsSectionLetterTop + kTwilightContactsSectionLetterHeight + kTwilightContactsSectionLetterBottom;
     self.contactsTable.sectionIndexColor = TwilightContactsPinkTone();
     self.contactsTable.sectionIndexBackgroundColor = UIColor.clearColor;
-    if (@available(iOS 15.0, *)) {
-        self.contactsTable.sectionHeaderTopPadding = 0.0;
-    }
+    self.contactsTable.sectionHeaderTopPadding = 0.0;
     self.contactsTable.layoutMargins = UIEdgeInsetsMake(0, 15.0, 0, 16.0);
     self.contactsTable.cellLayoutMarginsFollowReadableWidth = NO;
     [self.contactsTable registerClass:[TwilightCircleContactsLaneCell class] forCellReuseIdentifier:@"TwilightCircleContactsLaneCell"];

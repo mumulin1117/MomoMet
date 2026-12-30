@@ -462,19 +462,6 @@ typedef NS_ENUM(NSInteger, TwilightParlorLedgerChoiceField) {
 - (UIView *)ledgerValueLaneWithCaption:(NSString *)caption
                                  value:(NSString *)value
                           showsChevron:(BOOL)showsChevron
-                         valueEditable:(BOOL)valueEditable {
-    return [self ledgerValueLaneWithCaption:caption
-                                      value:value
-                               showsChevron:showsChevron
-                              valueEditable:valueEditable
-                         editableValueField:NULL
-                               keyboardType:UIKeyboardTypeDefault
-                                 valueLabel:NULL];
-}
-
-- (UIView *)ledgerValueLaneWithCaption:(NSString *)caption
-                                 value:(NSString *)value
-                          showsChevron:(BOOL)showsChevron
                          valueEditable:(BOOL)valueEditable
                             valueLabel:(UILabel * _Nullable * _Nullable)valueLabelOut {
     return [self ledgerValueLaneWithCaption:caption

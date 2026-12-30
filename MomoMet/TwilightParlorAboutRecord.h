@@ -4,7 +4,6 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface TwilightParlorAboutRecord : NSObject
 
-@property (nonatomic, copy) NSString *ledgerMark;
 @property (nonatomic, copy, nullable) NSString *parlorName;
 @property (nonatomic, copy, nullable) NSString *originDay;
 @property (nonatomic, assign) NSInteger originYears;

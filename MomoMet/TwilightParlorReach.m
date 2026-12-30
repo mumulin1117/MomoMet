@@ -10,8 +10,8 @@
 #import "TwilightParlorAboutRecord.h"
 #import "TwilightAtriumFeedCandidateRecord.h"
 
-NSString * const TwilightParlorActiveLedgerVaultKey = @"TwilightParlorActiveLedgerMark";
-NSString * const TwilightParlorReachErrorDomain = @"TwilightParlorReachErrorDomain";
+static NSString * const TwilightParlorActiveLedgerVaultKey = @"TwilightParlorActiveLedgerMark";
+static NSString * const TwilightParlorReachErrorDomain = @"TwilightParlorReachErrorDomain";
 
 NSString *TwilightParlorReachLocalizedError(NSString *code) {
     if (code.length == 0) {
@@ -26,7 +26,6 @@ NSString *TwilightParlorReachLocalizedError(NSString *code) {
         @"latch_mismatch": NSLocalizedString(@"メールアドレスまたはパスワードが正しくありません。", nil),
         @"latch_missing": NSLocalizedString(@"パスワードを入力してください。", nil),
         @"parlor_missing": NSLocalizedString(@"アカウントが見つかりません。", nil),
-        @"murmur_missing": NSLocalizedString(@"コメントを入力してください。", nil),
         @"atrium_missing": NSLocalizedString(@"この投稿は見つかりません。", nil),
         @"intro_kind_missing": NSLocalizedString(@"紹介の種類を選んでください。", nil),
         @"intro_kind_invalid": NSLocalizedString(@"紹介の種類が正しくありません。", nil),
@@ -1132,28 +1131,29 @@ NSString *TwilightParlorReachLocalizedError(NSString *code) {
 }
 
 - (void)summonForgeEnrollmentWithDraft:(TwilightForgeEnrollmentDraft *)draft
-                             completion:(void (^)(NSString * _Nullable, TwilightParlorLedgerRecord * _Nullable, NSError * _Nullable))completion {
+                             completion:(void (^)(TwilightParlorLedgerRecord * _Nullable, NSError * _Nullable))completion {
     NSString *validation = [draft validationMessageBeforeSummon];
     if (validation.length > 0) {
-        completion(nil, nil, [NSError errorWithDomain:TwilightParlorReachErrorDomain code:7 userInfo:@{NSLocalizedDescriptionKey: validation}]);
+        completion(nil, [NSError errorWithDomain:TwilightParlorReachErrorDomain code:7 userInfo:@{NSLocalizedDescriptionKey: validation}]);
         return;
     }
     [self postJSONAtPath:@"/forge/enrollment" body:[draft parlorSummonPayload] completion:^(NSDictionary *payload, NSError *error) {
         if (error) {
-            completion(nil, nil, error);
+            completion(nil, error);
             return;
         }
         NSDictionary *raw = payload[@"ledger"];
-        if (![raw isKindOfClass:[NSDictionary class]]) {
-            completion(nil, nil, [NSError errorWithDomain:TwilightParlorReachErrorDomain code:8 userInfo:@{NSLocalizedDescriptionKey: TwilightParlorReachLocalizedError(@"ledger_missing")}]);
+        TwilightParlorLedgerRecord *ledgerRecord = nil;
+        if ([raw isKindOfClass:[NSDictionary class]]) {
+            ledgerRecord = [TwilightParlorLedgerRecord recordWithDictionary:raw];
+        }
+        // 上传头像和进入首页都需要有效的账号标识。
+        NSString *mark = [ledgerRecord.ledgerMark stringByTrimmingCharactersInSet:[NSCharacterSet whitespaceAndNewlineCharacterSet]];
+        if (mark.length == 0) {
+            completion(nil, [NSError errorWithDomain:TwilightParlorReachErrorDomain code:8 userInfo:@{NSLocalizedDescriptionKey: TwilightParlorReachLocalizedError(@"ledger_missing")}]);
             return;
         }
-        TwilightParlorLedgerRecord *ledgerRecord = [TwilightParlorLedgerRecord recordWithDictionary:raw];
-        NSString *sessionMark = [payload[@"sessionMark"] isKindOfClass:[NSString class]] ? payload[@"sessionMark"] : nil;
-        if (sessionMark.length == 0) {
-            sessionMark = ledgerRecord.relayChannel.length > 0 ? ledgerRecord.relayChannel : ledgerRecord.ledgerMark;
-        }
-        completion(sessionMark, ledgerRecord, nil);
+        completion(ledgerRecord, nil);
     }];
 }
 

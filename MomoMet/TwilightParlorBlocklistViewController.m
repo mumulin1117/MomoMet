@@ -14,7 +14,6 @@ static const CGFloat kBlocklistCaptionInset = 8.0;
 @property (nonatomic, copy) NSString *ledgerMark;
 @property (nonatomic, copy) NSString *parlorName;
 @property (nonatomic, copy, nullable) NSString *portrait;
-@property (nonatomic, copy, nullable) NSString *spotlightCover;
 @end
 
 @implementation TwilightParlorBlocklistEntry
@@ -164,10 +163,6 @@ static const CGFloat kBlocklistCaptionInset = 8.0;
     entry.ledgerMark = ledgerMark;
     entry.parlorName = [dictionary[@"parlorName"] isKindOfClass:[NSString class]] ? dictionary[@"parlorName"] : @"";
     entry.portrait = [dictionary[@"portrait"] isKindOfClass:[NSString class]] ? dictionary[@"portrait"] : nil;
-    id spotlight = dictionary[@"spotlightCover"];
-    if ([spotlight isKindOfClass:[NSString class]] && [(NSString *)spotlight length] > 0) {
-        entry.spotlightCover = spotlight;
-    }
     return entry;
 }
 

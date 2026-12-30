@@ -44,7 +44,6 @@
     scrollView.backgroundColor = UIColor.clearColor;
     scrollView.contentInsetAdjustmentBehavior = UIScrollViewContentInsetAdjustmentNever;
     scrollView.keyboardDismissMode = UIScrollViewKeyboardDismissModeInteractive;
-    _scrollView = scrollView;
 
     UIView *canvas = [[UIView alloc] init];
     canvas.translatesAutoresizingMaskIntoConstraints = NO;

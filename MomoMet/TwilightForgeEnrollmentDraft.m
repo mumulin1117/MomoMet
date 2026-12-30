@@ -8,8 +8,6 @@
         _relayChannel = @"";
         _innerLatch = @"";
         _covenantSealed = NO;
-        _vintageLower = 18;
-        _vintageUpper = 99;
     }
     return self;
 }
@@ -25,20 +23,9 @@
     if (self.haven.length > 0) {
         payload[@"haven"] = self.haven;
     }
-    if (self.kinship.length > 0) {
-        payload[@"kinship"] = self.kinship;
-    }
-    if (self.rhythm.length > 0) {
-        payload[@"rhythm"] = self.rhythm;
-    }
-    if (self.affinity.length > 0) {
-        payload[@"affinity"] = self.affinity;
-    }
-    if (self.creed.length > 0) {
-        payload[@"creed"] = self.creed;
-    }
-    payload[@"vintageLower"] = @(self.vintageLower);
-    payload[@"vintageUpper"] = @(self.vintageUpper);
+    // 注册页不再选择匹配年龄，保留接口原有的默认范围。
+    payload[@"vintageLower"] = @18;
+    payload[@"vintageUpper"] = @99;
     payload[@"echo"] = self.echo ?: @"";
     return payload;
 }

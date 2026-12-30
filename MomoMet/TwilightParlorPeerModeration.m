@@ -24,8 +24,7 @@
         if (!presenter) {
             return;
         }
-        TwilightUserReportViewController *reportVC = [[TwilightUserReportViewController alloc] initWithReportedLedgerMark:targetMark
-                                                                                                               parlorName:displayName];
+        TwilightUserReportViewController *reportVC = [[TwilightUserReportViewController alloc] init];
         [presenter.navigationController pushViewController:reportVC animated:YES];
     }];
     TwilightChoiceSheetOption *block = [TwilightChoiceSheetOption optionWithTitle:NSLocalizedString(@"ユーザーをブロック", nil)

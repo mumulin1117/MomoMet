@@ -4,7 +4,6 @@
 
 + (instancetype)recordWithDictionary:(NSDictionary *)dictionary {
     TwilightParlorFoyerRecord *record = [[TwilightParlorFoyerRecord alloc] init];
-    record.ledgerMark = [dictionary[@"ledgerMark"] isKindOfClass:[NSString class]] ? dictionary[@"ledgerMark"] : @"";
     id portraits = dictionary[@"portraits"];
     if ([portraits isKindOfClass:[NSArray class]]) {
         NSMutableArray<NSString *> *urls = [NSMutableArray array];
@@ -18,11 +17,9 @@
         record.portraits = @[];
     }
     record.portraitTally = [self integerValue:dictionary[@"portraitTally"]];
-    record.publishFloor = [self integerValue:dictionary[@"publishFloor"]];
     record.publishSweetSpot = [self integerValue:dictionary[@"publishSweetSpot"]];
     record.publishReady = [dictionary[@"publishReady"] boolValue];
     record.publishRemaining = [self integerValue:dictionary[@"publishRemaining"]];
-    record.matchTally = [self integerValue:dictionary[@"matchTally"]];
     if (dictionary[@"blockTally"] != nil) {
         record.blockTally = [self integerValue:dictionary[@"blockTally"]];
     } else {

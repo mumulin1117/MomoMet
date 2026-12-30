@@ -1,5 +1,5 @@
 :root {
-  /* Sampled from world-map-background.jpg edges — matches map chrome when scrolling */
+  /* 取地图边缘的颜色，让滚动时露出的背景与地图衔接。 */
   --world-chrome: rgb(187, 215, 94);
 }
 

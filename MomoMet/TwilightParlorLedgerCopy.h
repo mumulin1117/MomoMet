@@ -11,7 +11,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 + (NSArray<NSString *> *)majorJapaneseHavenChoices;
 
-/// Each option: `title` (display), `value` (API / stored string).
+/// 每个选项的 title 用于展示，value 用于提交和保存。
 + (NSArray<NSDictionary<NSString *, NSString *> *> *)kinshipChoiceOptions;
 + (NSArray<NSDictionary<NSString *, NSString *> *> *)affinityChoiceOptions;
 + (NSArray<NSDictionary<NSString *, NSString *> *> *)rhythmChoiceOptions;

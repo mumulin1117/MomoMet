@@ -17,7 +17,7 @@
 
 @implementation TwilightWorldLaneViewController
 
-/// Matches WorldLane `world.css` --world-chrome (sampled from map image edges).
+/// 取地图边缘的颜色，与 world.css 中的 --world-chrome 保持一致。
 static UIColor *TwilightWorldLaneChromeColor(void) {
     return [UIColor colorWithRed:187.0 / 255.0 green:215.0 / 255.0 blue:94.0 / 255.0 alpha:1.0];
 }

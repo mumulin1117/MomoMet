@@ -138,7 +138,7 @@ static NSArray<NSNumber *> *TwilightCircleTabTitleGradientLocations(void) {
 }
 
 - (void)drawTextInRect:(CGRect)rect {
-    // Gradient + stroke are rendered via the mask layer.
+    // 渐变和描边由蒙版绘制，避免重复绘制文字。
 }
 
 - (void)refreshGradientMask {
